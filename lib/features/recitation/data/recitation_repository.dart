@@ -1,12 +1,17 @@
 import 'dart:async';
 import 'dart:io';
 
+import 'package:flutter/foundation.dart' show kIsWeb;
+
 import '../domain/recitation_player.dart';
 import '../domain/reciter.dart';
 
 /// Locates verse audio: a downloaded file when available, otherwise the
 /// EveryAyah stream. Downloads are stored per reciter under
 /// `<app support>/recitations/<folder>/SSSAAA.mp3`.
+///
+/// In the browser there is no file system: verses always stream, and the
+/// service worker keeps recently played verses for offline use.
 class RecitationRepository {
   RecitationRepository(this._root, {HttpClient Function()? httpClient})
       : _httpClient = httpClient ?? HttpClient.new;
@@ -26,12 +31,17 @@ class RecitationRepository {
 
   File localFile(Reciter r, int surah, int ayah) => File('${_dir(r).path}/${fileName(surah, ayah)}');
 
+  /// False in the browser, where per-surah downloads are not offered.
+  static bool get supportsDownloads => !kIsWeb;
+
   AudioTrack track(Reciter r, int surah, int ayah) {
+    if (!supportsDownloads) return UrlTrack(remoteUri(r, surah, ayah));
     final file = localFile(r, surah, ayah);
     return file.existsSync() ? FileTrack(file.path) : UrlTrack(remoteUri(r, surah, ayah));
   }
 
   int downloadedCount(Reciter r, int surah, int verseCount) {
+    if (!supportsDownloads) return 0;
     var n = 0;
     for (var a = 1; a <= verseCount; a++) {
       if (localFile(r, surah, a).existsSync()) n++;
@@ -52,6 +62,7 @@ class RecitationRepository {
     void Function(int done)? onProgress,
     bool Function()? isCancelled,
   }) async {
+    if (!supportsDownloads) throw UnsupportedError('Downloads are not available in the browser');
     final dir = _dir(r)..createSync(recursive: true);
     final client = _httpClient()..connectionTimeout = const Duration(seconds: 20);
     try {
@@ -78,6 +89,7 @@ class RecitationRepository {
   }
 
   void deleteSurah(Reciter r, int surah, int verseCount) {
+    if (!supportsDownloads) return;
     for (var a = 1; a <= verseCount; a++) {
       final f = localFile(r, surah, a);
       if (f.existsSync()) f.deleteSync();
@@ -86,6 +98,7 @@ class RecitationRepository {
 
   /// Total bytes of downloaded audio for every reciter.
   int downloadedBytes() {
+    if (!supportsDownloads) return 0;
     final dir = Directory('${_root.path}/recitations');
     if (!dir.existsSync()) return 0;
     return dir
@@ -96,6 +109,7 @@ class RecitationRepository {
   }
 
   void deleteAll() {
+    if (!supportsDownloads) return;
     final dir = Directory('${_root.path}/recitations');
     if (dir.existsSync()) dir.deleteSync(recursive: true);
   }

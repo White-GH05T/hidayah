@@ -1,3 +1,4 @@
+import 'package:flutter/foundation.dart' show kIsWeb;
 import 'package:flutter_timezone/flutter_timezone.dart';
 import 'package:geolocator/geolocator.dart';
 
@@ -38,7 +39,8 @@ class LocationService {
         locationSettings: const LocationSettings(accuracy: LocationAccuracy.medium, timeLimit: Duration(seconds: 20)),
       );
     } catch (_) {
-      final last = await Geolocator.getLastKnownPosition();
+      // Browsers have no last-known position.
+      final last = kIsWeb ? null : await Geolocator.getLastKnownPosition();
       if (last == null) throw const LocationException(LocationFailure.unavailable);
       return _fromPosition(last);
     }

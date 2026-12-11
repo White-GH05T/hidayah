@@ -3393,6 +3393,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'The letter name is spoken by your phone\'s voice. For exact pronunciation, listen to the recited word below and check with a teacher.'**
   String get deviceVoiceNote;
+
+  /// Button on the Qibla screen in the browser: asks the user to allow motion sensors (needed by Safari).
+  ///
+  /// In en, this message translates to:
+  /// **'Enable compass'**
+  String get enableCompass;
 }
 
 class _AppLocalizationsDelegate

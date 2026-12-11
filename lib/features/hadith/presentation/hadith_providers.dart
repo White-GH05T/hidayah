@@ -2,7 +2,7 @@ import 'dart:convert';
 
 import 'package:flutter/widgets.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:sqlite3/sqlite3.dart';
+import 'package:hidayah/core/services/sql.dart';
 
 import '../../../core/services/database_files.dart';
 import '../../../core/services/database_providers.dart';

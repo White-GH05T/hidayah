@@ -1949,4 +1949,7 @@ class AppLocalizationsTa extends AppLocalizations {
   @override
   String get deviceVoiceNote =>
       'எழுத்தின் பெயர் உங்கள் தொலைபேசியின் குரலில் சொல்லப்படுகிறது. சரியான உச்சரிப்புக்குக் கீழே உள்ள ஓதப்பட்ட சொல்லைக் கேட்டு, ஆசிரியரிடம் சரிபாருங்கள்.';
+
+  @override
+  String get enableCompass => 'திசைகாட்டியை இயக்கு';
 }

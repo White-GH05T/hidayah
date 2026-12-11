@@ -1,6 +1,7 @@
 import 'dart:async';
 import 'dart:io';
 
+import 'package:flutter/foundation.dart' show kIsWeb;
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
@@ -62,8 +63,10 @@ class PronunciationController extends Notifier<PronunciationState> {
     final index = ref.read(learningContentProvider).wordAudio;
     final path = index.pathOf(word);
     if (path == null) return;
-    final file = File('${ref.read(appSupportDirectoryProvider).path}/word_audio/$path');
     await ref.read(quranAudioProvider.notifier).stop();
+    // The browser streams the recording; the service worker caches it.
+    if (kIsWeb) return _start(word, UrlTrack(Uri.parse('${index.audioBase}$path')));
+    final file = File('${ref.read(appSupportDirectoryProvider).path}/word_audio/$path');
     if (!file.existsSync()) {
       state = PronunciationState(loading: word.key);
       try {
@@ -73,6 +76,10 @@ class PronunciationController extends Notifier<PronunciationState> {
         return;
       }
     }
+    await _start(word, FileTrack(file.path));
+  }
+
+  Future<void> _start(WordRef word, AudioTrack track) async {
     if (!ref.mounted) return;
     final player = _player ??= ref.read(recitationPlayerFactoryProvider)();
     _sub ??= player.states.listen((s) {
@@ -82,7 +89,7 @@ class PronunciationController extends Notifier<PronunciationState> {
       }
     });
     state = PronunciationState(playing: word.key);
-    await player.load([FileTrack(file.path)]);
+    await player.load([track]);
     await player.play();
   }
 }

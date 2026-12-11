@@ -47,3 +47,7 @@ app.*.map.json
 
 #Ignore vscode AI rules
 .github/instructions/codacy.instructions.md
+
+# Vercel CLI project link and environment pulled by it
+.vercel/
+.env*.local

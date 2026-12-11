@@ -1,8 +1,11 @@
+import 'dart:io' show Directory;
+
 import 'package:audio_session/audio_session.dart';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_timezone/flutter_timezone.dart';
+import 'package:flutter_web_plugins/url_strategy.dart';
 import 'package:path_provider/path_provider.dart';
 import 'package:timezone/data/latest_all.dart' as tzdata;
 import 'package:timezone/timezone.dart' as tz;
@@ -17,6 +20,9 @@ import 'features/learning/presentation/learning_providers.dart';
 import 'features/recitation/presentation/controllers/recitation_providers.dart';
 
 Future<void> main() async {
+  // Clean browser URLs (quran.aruran.in/qibla instead of /#/qibla). No-op
+  // on Android and iOS.
+  usePathUrlStrategy();
   WidgetsFlutterBinding.ensureInitialized();
   installErrorHandlers();
   await startApp();
@@ -67,13 +73,19 @@ Future<void> _start() async {
     SharedPreferences.getInstance(),
     DatabaseFiles.openQuran(),
     DatabaseFiles.openUser(),
-    getApplicationSupportDirectory(),
+    // The browser has no app folder: recitation streams and word audio is
+    // fetched from its URL (the service worker caches what was heard).
+    kIsWeb ? Future.value(Directory('/')) : getApplicationSupportDirectory(),
     loadLearningContent(),
   ).wait;
   UserDatabase.migrate(userDb);
   // Recitation is spoken content: play through the silent switch on iOS and
   // duck/pause correctly for calls and other apps.
-  await (await AudioSession.instance).configure(const AudioSessionConfiguration.speech());
+  try {
+    await (await AudioSession.instance).configure(const AudioSessionConfiguration.speech());
+  } catch (e) {
+    if (!kIsWeb) rethrow;
+  }
   runApp(
     ProviderScope(
       overrides: [

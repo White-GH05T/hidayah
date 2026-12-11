@@ -1,4 +1,4 @@
-import 'package:sqlite3/sqlite3.dart';
+import 'package:hidayah/core/services/sql.dart';
 
 import '../../quran/domain/entities/quran_entities.dart';
 import '../domain/entities/bookmark.dart';

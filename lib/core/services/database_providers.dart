@@ -1,5 +1,5 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:sqlite3/sqlite3.dart';
+import 'package:hidayah/core/services/sql.dart';
 
 /// Opened in `main()` (behind the native splash) and injected here.
 final quranDatabaseProvider = Provider<Database>(

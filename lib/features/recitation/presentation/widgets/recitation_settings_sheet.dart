@@ -4,6 +4,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import '../../../../core/l10n/app_localizations.dart';
 import '../../../../core/theme/app_theme.dart';
 import '../../../../core/theme/app_typography.dart';
+import '../../data/recitation_repository.dart';
 import '../../domain/reciter.dart';
 import '../controllers/download_controller.dart';
 import '../controllers/recitation_providers.dart';
@@ -86,7 +87,8 @@ class _RecitationSettings extends ConsumerWidget {
                 ref.read(recitationPreferencesProvider.notifier).update((p) => p.copyWith(followAudio: v)),
           ),
           heading(l10n.offlineAudio),
-          _DownloadTile(reciter: prefs.reciter, surah: surah, verseCount: verseCount),
+          if (RecitationRepository.supportsDownloads)
+            _DownloadTile(reciter: prefs.reciter, surah: surah, verseCount: verseCount),
           Padding(
             padding: const EdgeInsets.fromLTRB(4, 12, 4, 0),
             child: Text(l10n.recitationSourceNote, style: theme.textTheme.bodySmall),

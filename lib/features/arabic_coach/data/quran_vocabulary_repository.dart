@@ -1,5 +1,5 @@
 import 'package:meta/meta.dart';
-import 'package:sqlite3/sqlite3.dart';
+import 'package:hidayah/core/services/sql.dart';
 
 import '../../../core/utilities/arabic_normalizer.dart';
 

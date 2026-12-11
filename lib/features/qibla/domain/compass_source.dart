@@ -65,3 +65,10 @@ class DeviceCompassSource implements CompassSource {
     }
   }
 }
+
+/// Implemented by sources that need the user to allow motion sensors with a
+/// tap before readings start (Safari on iPhone and iPad).
+abstract interface class CompassPermission {
+  bool get needsPermission;
+  Future<bool> requestPermission();
+}

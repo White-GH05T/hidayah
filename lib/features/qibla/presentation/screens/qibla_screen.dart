@@ -1,5 +1,6 @@
 import 'dart:async';
 
+import 'package:flutter/foundation.dart' show kIsWeb;
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
@@ -13,9 +14,12 @@ import '../../../prayer_times/domain/prayer_models.dart';
 import '../../../prayer_times/presentation/controllers/prayer_providers.dart';
 import '../../../prayer_times/presentation/screens/location_setup.dart';
 import '../../domain/compass_source.dart';
+import '../../domain/web_compass_source_stub.dart' if (dart.library.js_interop) '../../domain/web_compass_source.dart';
 import '../widgets/qibla_compass.dart';
 
-final compassSourceProvider = Provider<CompassSource>((ref) => DeviceCompassSource());
+final compassSourceProvider = Provider<CompassSource>(
+  (ref) => kIsWeb ? createWebCompassSource() : DeviceCompassSource(),
+);
 
 /// Live Qibla direction. Works offline once a location is known: the bearing
 /// is a great-circle calculation and the heading comes from device sensors.
@@ -114,7 +118,7 @@ class _QiblaViewState extends ConsumerState<_QiblaView> {
     _lifecycle;
     _sub?.cancel();
     final source = ref.read(compassSourceProvider);
-    if (!source.hasSensor) return;
+    if (!source.hasSensor || _waitingForPermission(source)) return;
     _sub = source
         .readings(latitude: widget.location.latitude, longitude: widget.location.longitude)
         .listen((r) {
@@ -135,6 +139,16 @@ class _QiblaViewState extends ConsumerState<_QiblaView> {
         _wasAligned = aligned;
       });
     });
+  }
+
+  static bool _waitingForPermission(CompassSource source) =>
+      source is CompassPermission && (source as CompassPermission).needsPermission;
+
+  Future<void> _allowCompass(CompassPermission source) async {
+    if (await source.requestPermission() && mounted) {
+      setState(() {});
+      _listen();
+    }
   }
 
   @override
@@ -208,6 +222,17 @@ class _QiblaViewState extends ConsumerState<_QiblaView> {
           textAlign: TextAlign.center,
           style: theme.textTheme.titleLarge?.copyWith(color: aligned ? const Color(0xFF2E9E6A) : null),
         ),
+        if (source.hasSensor && _waitingForPermission(source))
+          Padding(
+            padding: const EdgeInsets.only(top: 12),
+            child: Center(
+              child: FilledButton.icon(
+                onPressed: () => _allowCompass(source as CompassPermission),
+                icon: const Icon(Icons.explore_outlined),
+                label: Text(l10n.enableCompass),
+              ),
+            ),
+          ),
         const SizedBox(height: 8),
         Text(
           '${l10n.qiblaBearing(bearing.toStringAsFixed(1))} · ${l10n.distanceToMakkah(distance.round())}',

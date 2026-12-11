@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Replaced by `flutter build web --base-href`; the app is served from the root. -->
+  <base href="$FLUTTER_BASE_HREF">
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Hidayah – Your Path to Guidance</title>
+  <meta name="description" content="Read the Quran with Tajweed colours, recitation and English and Tamil translations. Prayer times, Qibla, Hadith, Arabic and Tajweed lessons, duas and notes. Free, private and works offline.">
+  <meta name="application-name" content="Hidayah">
+  <meta name="theme-color" content="#0E4D3B" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0B1714" media="(prefers-color-scheme: dark)">
+  <meta name="color-scheme" content="light dark">
+
+  <!-- Open Graph / link previews -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Hidayah">
+  <meta property="og:title" content="Hidayah – Your Path to Guidance">
+  <meta property="og:description" content="Quran reader, prayer times, Qibla, Hadith and learning – in English, Tamil and Arabic. Works offline.">
+  <meta property="og:url" content="https://quran.aruran.in/">
+  <meta property="og:image" content="https://quran.aruran.in/icons/Icon-512.png">
+  <meta name="twitter:card" content="summary">
+
+  <!-- Installed app (iOS / Android) -->
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Hidayah">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="icon" type="image/svg+xml" href="icons/icon.svg">
+  <link rel="manifest" href="manifest.json">
+
+  <style>
+    html, body { margin: 0; height: 100%; background: #FBF8F1; }
+    #splash {
+      position: fixed; inset: 0; display: flex; flex-direction: column;
+      align-items: center; justify-content: center; gap: 28px;
+      background: #FBF8F1; transition: opacity .35s ease; z-index: 10;
+    }
+    #splash img { width: 192px; height: 192px; }
+    #splash .logo-dark { display: none; }
+    #splash .bar { width: 120px; height: 3px; border-radius: 3px; background: rgba(14, 77, 59, .15); overflow: hidden; }
+    #splash .bar::after {
+      content: ""; display: block; width: 40%; height: 100%; background: #0E4D3B; border-radius: 3px;
+      animation: hidayah-load 1.2s ease-in-out infinite;
+    }
+    @keyframes hidayah-load { 0% { transform: translateX(-100%); } 100% { transform: translateX(250%); } }
+    @media (prefers-color-scheme: dark) {
+      html, body, #splash { background: #0B1714; }
+      #splash .logo-light { display: none; }
+      #splash .logo-dark { display: block; }
+      #splash .bar { background: rgba(201, 162, 90, .2); }
+      #splash .bar::after { background: #C9A25A; }
+    }
+    #splash.hidden { opacity: 0; pointer-events: none; }
+    noscript p { font: 16px/1.5 system-ui, sans-serif; text-align: center; padding: 32px; color: #0E4D3B; }
+  </style>
+</head>
+<body>
+  <div id="splash" aria-label="Hidayah is loading" role="progressbar">
+    <img class="logo-light" src="splash/logo_light.png" alt="Hidayah">
+    <img class="logo-dark" src="splash/logo_dark.png" alt="Hidayah">
+    <div class="bar"></div>
+  </div>
+  <noscript><p>Hidayah needs JavaScript to run.</p></noscript>
+
+  <script>
+    // Offline support: the service worker caches the app and its content.
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', function () {
+        navigator.serviceWorker.register('sw.js', { scope: './' }).catch(function (e) {
+          console.warn('Service worker registration failed', e);
+        });
+      });
+    }
+    // Remove the loading screen once Flutter has drawn its first frame.
+    window.addEventListener('flutter-first-frame', function () {
+      var s = document.getElementById('splash');
+      s.classList.add('hidden');
+      setTimeout(function () { s.remove(); }, 400);
+    });
+  </script>
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+</html>

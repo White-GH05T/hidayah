@@ -1122,5 +1122,9 @@
     }
   },
   "noArabicVoice": "This device has no Arabic voice. Add one in your phone's text-to-speech settings.",
-  "deviceVoiceNote": "The letter name is spoken by your phone's voice. For exact pronunciation, listen to the recited word below and check with a teacher."
+  "deviceVoiceNote": "The letter name is spoken by your phone's voice. For exact pronunciation, listen to the recited word below and check with a teacher.",
+  "enableCompass": "Enable compass",
+  "@enableCompass": {
+    "description": "Button on the Qibla screen in the browser: asks the user to allow motion sensors (needed by Safari)."
+  }
 }

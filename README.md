@@ -1,7 +1,7 @@
 # Hidayah – Your Path to Guidance
 
-Flutter app (Android + iOS) for Quran reading, learning and daily Islamic practice.
-Package ID: `com.hidayah.quran`.
+Flutter app (Android, iOS and the web) for Quran reading, learning and daily Islamic practice.
+Package ID: `com.hidayah.quran`. Web app: **https://quran.aruran.in** (installable PWA).
 
 ## Status
 **Phase 6 – Finalisation: complete.** Release steps, store forms and the offline table are in [docs/RELEASE.md](docs/RELEASE.md). It includes:
@@ -106,6 +106,25 @@ flutter run
 flutter test                     # unit, widget and golden tests
 flutter analyze
 ```
+
+## Web app (PWA)
+The same Flutter code runs in the browser and installs as an app (Add to Home Screen / Install) at **https://quran.aruran.in**.
+
+```bash
+tool/web/build.sh      # flutter build web + service-worker precache list → build/web
+tool/web/deploy.sh     # build and deploy to Vercel production (needs `vercel link` once)
+```
+
+- **Databases:** SQLite runs as WebAssembly (`web/sqlite3.wasm`, from the [sqlite3 package release](https://github.com/simolus3/sqlite3.dart/releases/tag/sqlite3-3.5.2) that matches `pubspec.lock`; update it together with the package). Repositories use the platform-neutral API through `lib/core/services/sql.dart`; `database_files_io.dart` / `database_files_web.dart` open the files.
+  - `quran.db` and `hadith.db` are loaded read-only into memory (the Hadith database is unpacked with the browser's `DecompressionStream`).
+  - `user.db` (bookmarks, notes, duas, history, progress) is stored in IndexedDB and never leaves the device.
+- **Offline:** `web/sw.js` precaches the app, fonts and the Quran database on install; the Hadith database is cached the first time it is opened. `tool/web/finalize_build.dart` writes the file list and a build hash into the worker, so each deploy replaces the old cache. Recitation streams from EveryAyah and needs a connection.
+- **URLs:** clean paths (`/quran/2`, `/qibla`, `/prayer`); `web/vercel.json` rewrites every route to `index.html`.
+- **Differences from the mobile app:**
+  - Recitation streams only; per-surah downloads are hidden.
+  - Prayer and reminder notifications are shown while the app or tab is open (browsers cannot schedule them for later).
+  - Qibla uses the browser's orientation sensor; Safari asks for permission with an "Enable compass" button. Desktop browsers show the bearing only.
+  - The Face ID / fingerprint privacy lock is not available in browsers and is hidden.
 
 ## Quran database
 ```bash

@@ -1,3 +1,4 @@
+import 'package:flutter/foundation.dart' show kIsWeb;
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
@@ -8,6 +9,7 @@ import '../../../../core/routing/app_router.dart';
 import '../../../../core/theme/app_theme.dart';
 import '../../../privacy/presentation/private_gate.dart';
 import '../../../quran/presentation/widgets/reading_settings_sheet.dart';
+import '../../../recitation/data/recitation_repository.dart';
 import '../../../recitation/presentation/controllers/download_controller.dart';
 import '../../../recitation/presentation/controllers/recitation_providers.dart';
 import '../controllers/settings_controllers.dart';
@@ -54,7 +56,7 @@ class SettingsScreen extends ConsumerWidget {
             trailing: const Icon(Icons.chevron_right_rounded),
             onTap: () => showReadingSettingsSheet(context),
           ),
-          const _DownloadedAudioTile(),
+          if (RecitationRepository.supportsDownloads) const _DownloadedAudioTile(),
           ListTile(
             leading: const Icon(Icons.access_time_rounded),
             title: Text(l10n.prayerSettings),
@@ -67,6 +69,8 @@ class SettingsScreen extends ConsumerWidget {
             trailing: const Icon(Icons.chevron_right_rounded),
             onTap: () => context.push(Routes.reminders),
           ),
+          // Device biometrics/passcode are not available to web pages.
+          if (!kIsWeb)
           Consumer(
             builder: (context, ref, _) {
               final lock = ref.watch(privacyLockProvider);

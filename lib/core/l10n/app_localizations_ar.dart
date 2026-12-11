@@ -1932,4 +1932,7 @@ class AppLocalizationsAr extends AppLocalizations {
   @override
   String get deviceVoiceNote =>
       'يُنطق اسم الحرف بصوت هاتفك. للنطق الدقيق استمع إلى الكلمة المتلوّة أدناه وراجع معلمًا.';
+
+  @override
+  String get enableCompass => 'تفعيل البوصلة';
 }

@@ -15,6 +15,7 @@ import '../../features/reminders/presentation/controllers/reminders_providers.da
 import '../../features/settings/presentation/controllers/settings_controllers.dart';
 import '../l10n/app_localizations.dart';
 import 'notification_planner.dart';
+import 'web_notifications_stub.dart' if (dart.library.js_interop) 'web_notifications.dart';
 
 const _snoozeAction = 'snooze';
 const _snoozeMinutes = 10;
@@ -198,7 +199,9 @@ void notificationBackgroundHandler(NotificationResponse response) {
   }());
 }
 
-final notificationServiceProvider = Provider<NotificationService>((ref) => LocalNotificationService());
+final notificationServiceProvider = Provider<NotificationService>(
+  (ref) => kIsWeb ? createWebNotificationService() : LocalNotificationService(),
+);
 
 /// Gathers prayer settings and reminders and applies the plan.
 class NotificationScheduler {

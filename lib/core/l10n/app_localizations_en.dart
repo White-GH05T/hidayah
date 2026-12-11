@@ -1940,4 +1940,7 @@ class AppLocalizationsEn extends AppLocalizations {
   @override
   String get deviceVoiceNote =>
       'The letter name is spoken by your phone\'s voice. For exact pronunciation, listen to the recited word below and check with a teacher.';
+
+  @override
+  String get enableCompass => 'Enable compass';
 }
