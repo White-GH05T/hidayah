@@ -1,0 +1,107 @@
+{
+  "surah": {
+    "number": 96,
+    "nameArabic": "العلق",
+    "nameTransliterated": "Al-ʿAlaq",
+    "nameEnglish": "The Clinging Substance"
+  },
+  "bismillah": {
+    "arabic": "بِسْمِ ٱللَّهِ ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ",
+    "audio": "assets/audio/onboarding/001001.mp3"
+  },
+  "verses": [
+    {
+      "surah": 96,
+      "ayah": 1,
+      "arabic": "ٱقْرَأْ بِٱسْمِ رَبِّكَ ٱلَّذِى خَلَقَ",
+      "translations": {
+        "en": "Recite in the name of your Lord who created –",
+        "ta": "(நபியே! இப்பிரபஞ்சத்தை) படைத்த உம் இறைவனின் பெயரால் படிப்பீராக!"
+      },
+      "audio": "assets/audio/onboarding/096001.mp3"
+    },
+    {
+      "surah": 96,
+      "ayah": 2,
+      "arabic": "خَلَقَ ٱلْإِنسَـٰنَ مِنْ عَلَقٍ",
+      "translations": {
+        "en": "Created man from a clinging substance.",
+        "ta": "அவன் மனிதர்களை (கற்பப் பையில்) ஒட்டியிருக்கும் இரத்தக்கட்டியிலிருந்து படைத்தான்."
+      },
+      "audio": "assets/audio/onboarding/096002.mp3"
+    },
+    {
+      "surah": 96,
+      "ayah": 3,
+      "arabic": "ٱقْرَأْ وَرَبُّكَ ٱلْأَكْرَمُ",
+      "translations": {
+        "en": "Recite, and your Lord is the most Generous -",
+        "ta": "படிப்பீராக! இன்னும், உம் இறைவன் பெரும் கண்ணியவான் (பெரும் கொடையாளன்) ஆவான்."
+      },
+      "audio": "assets/audio/onboarding/096003.mp3"
+    },
+    {
+      "surah": 96,
+      "ayah": 4,
+      "arabic": "ٱلَّذِى عَلَّمَ بِٱلْقَلَمِ",
+      "translations": {
+        "en": "Who taught by the pen –",
+        "ta": "அவன் எழுதுகோல் மூலம் (எழுதுவதைக்) கற்பித்தான்."
+      },
+      "audio": "assets/audio/onboarding/096004.mp3"
+    },
+    {
+      "surah": 96,
+      "ayah": 5,
+      "arabic": "عَلَّمَ ٱلْإِنسَـٰنَ مَا لَمْ يَعْلَمْ",
+      "translations": {
+        "en": "Taught man that which he knew not.",
+        "ta": "மனிதன் அறியாமல் இருந்ததை அவன் மனிதனுக்குக் கற்பித்தான்."
+      },
+      "audio": "assets/audio/onboarding/096005.mp3"
+    }
+  ],
+  "duaSourceVerse": {
+    "surah": 20,
+    "ayah": 114,
+    "surahNameTransliterated": "Ṭā-Hā",
+    "arabic": "فَتَعَـٰلَى ٱللَّهُ ٱلْمَلِكُ ٱلْحَقُّ ۗ وَلَا تَعْجَلْ بِٱلْقُرْءَانِ مِن قَبْلِ أَن يُقْضَىٰٓ إِلَيْكَ وَحْيُهُۥ ۖ وَقُل رَّبِّ زِدْنِى عِلْمًا",
+    "translations": {
+      "en": "So high [above all] is Allāh, the Sovereign,[861] the Truth.[862] And, [O Muḥammad], do not hasten with [recitation of] the Qur’ān before its revelation is completed to you, and say, \"My Lord, increase me in knowledge.\"",
+      "ta": "ஆக, உண்மையாளனும் அரசனுமாகிய அல்லாஹ் மிக உயர்ந்தவன். (நபியே!) குர்ஆனில் (ஒரு வசனம் இறக்கப்பட்ட பின்னர்) அதனுடைய (முழு விளக்கம் தொடர்பான) வஹ்யி உமக்கு அறிவிக்கப்படுவதற்கு முன்னர் அவசரப்ப(ட்டு பிறருக்கு ஓதி காண்பித்து வி)டாதீர்! இன்னும், கூறுவீராக: “என் இறைவா எனக்கு ஞானத்தை அதிகப்படுத்து!”"
+    }
+  },
+  "attribution": {
+    "arabic": {
+      "source": "Tanzil Project",
+      "edition": "Uthmani 1.1",
+      "license": "Creative Commons Attribution 3.0 – verbatim copies only",
+      "url": "https://tanzil.net",
+      "notice": "# PLEASE DO NOT REMOVE OR CHANGE THIS COPYRIGHT BLOCK\n#====================================================================\n#\n#  Tanzil Quran Text (Uthmani, Version 1.1)\n#  Copyright (C) 2007-2026 Tanzil Project\n#  License: Creative Commons Attribution 3.0\n#\n#  This copy of the Quran text is carefully produced, highly \n#  verified and continuously monitored by a group of specialists \n#  at Tanzil Project.\n#\n#  TERMS OF USE:\n#\n#  - Permission is granted to copy and distribute verbatim copies \n#    of this text, but CHANGING IT IS NOT ALLOWED.\n#\n#  - This Quran text can be used in any website or application, \n#    provided that its source (Tanzil Project) is clearly indicated, \n#    and a link is made to tanzil.net to enable users to keep\n#    track of changes.\n#\n#  - This copyright notice shall be included in all verbatim copies \n#    of the text, and shall be reproduced appropriately in all files \n#    derived from or containing substantial portion of this text.\n#\n#  Please check updates at: http://tanzil.net/updates/\n#\n#===================================================================="
+    },
+    "translations": {
+      "en": {
+        "key": "english_saheeh",
+        "title": "English Translation - Noor International Center",
+        "translator": "Issued by Noor International Center.",
+        "version": "1.1.2",
+        "source": "QuranEnc.com",
+        "url": "https://quranenc.com/en/browse/english_saheeh"
+      },
+      "ta": {
+        "key": "tamil_omar",
+        "title": "Tamil Translation - Omar Sharif",
+        "translator": "Translated by Shaykh Omar Sharif ibn Abdussalam",
+        "version": "1.0.4",
+        "source": "QuranEnc.com",
+        "url": "https://quranenc.com/en/browse/tamil_omar"
+      }
+    },
+    "recitation": {
+      "reciter": "Mishary Rashid Alafasy",
+      "source": "EveryAyah.com",
+      "url": "https://everyayah.com"
+    }
+  },
+  "retrievedAt": "2026-11-08T16:34:45.625223Z"
+}

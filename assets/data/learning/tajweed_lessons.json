@@ -1,0 +1,337 @@
+{
+  "reviewStatus": "pending",
+  "reviewNote": "Explanations prepared for Hidayah following the standard Hafs ʿan ʿĀṣim curriculum (al-Jazariyyah / Tuḥfat al-Aṭfāl). Awaiting review by a qualified Tajweed teacher. Quranic examples are taken from the Tanzil text; annotated examples come from cpfair/quran-tajweed.",
+  "lessons": [
+    {
+      "id": "noon_sakinah",
+      "level": "beginner",
+      "nameAr": "أحكام النون الساكنة والتنوين",
+      "title": {"en": "Noon Sakinah and Tanween", "ta": "நூன் ஸாகினா மற்றும் தன்வீன்"},
+      "summary": {"en": "Four rules decided by the letter that follows.", "ta": "அடுத்து வரும் எழுத்தைப் பொறுத்து நான்கு விதிகள்."},
+      "body": {
+        "en": [
+          "A noon sakinah (نْ) is a noon with no vowel. Tanween is the doubled vowel at the end of a noun (ـً ـٍ ـٌ); it sounds like a noon sakinah.",
+          "How they are pronounced depends on the letter that comes next. There are four rules: Izhar (clear pronunciation), Idgham (merging), Iqlab (changing into meem) and Ikhfa (hiding). Each has its own lesson."
+        ],
+        "ta": [
+          "நூன் ஸாகினா (نْ) என்பது உயிர்க்குறி இல்லாத நூன் ஆகும். தன்வீன் (ـً ـٍ ـٌ) என்பது பெயர்ச்சொல்லின் இறுதியில் வரும் இரட்டை உயிர்க்குறி; அது நூன் ஸாகினாவைப் போலவே ஒலிக்கும்.",
+          "இவற்றை எவ்வாறு ஓத வேண்டும் என்பது அடுத்து வரும் எழுத்தைப் பொறுத்தது. இதற்கு நான்கு விதிகள் உள்ளன: இழ்ஹார் (தெளிவாக ஓதுதல்), இத்ஃகாம் (இணைத்தல்), இக்லாப் (மீமாக மாற்றுதல்), இக்ஃபா (மறைத்தல்). ஒவ்வொன்றுக்கும் தனிப் பாடம் உள்ளது."
+        ]
+      },
+      "letters": [
+        {"label": {"en": "Izhar – throat letters", "ta": "இழ்ஹார் – தொண்டை எழுத்துகள்"}, "letters": "ء ه ع ح غ خ"},
+        {"label": {"en": "Idgham – يرملون", "ta": "இத்ஃகாம் – يرملون"}, "letters": "ي ر م ل و ن"},
+        {"label": {"en": "Iqlab", "ta": "இக்லாப்"}, "letters": "ب"},
+        {"label": {"en": "Ikhfa – the remaining 15", "ta": "இக்ஃபா – மீதமுள்ள 15"}, "letters": "ت ث ج د ذ ز س ش ص ض ط ظ ف ق ك"}
+      ],
+      "rules": ["idghaam_ghunnah", "idghaam_no_ghunnah", "iqlab", "ikhfa"],
+      "examples": [
+        {"ref": "1:7", "words": "انعمت", "rule": "izhar"}
+      ]
+    },
+    {
+      "id": "izhar",
+      "level": "beginner",
+      "nameAr": "الإظهار الحلقي",
+      "title": {"en": "Izhar (clear pronunciation)", "ta": "இழ்ஹார் (தெளிவாக ஓதுதல்)"},
+      "summary": {"en": "Before the six throat letters, the noon is clear.", "ta": "ஆறு தொண்டை எழுத்துகளுக்கு முன் நூன் தெளிவாக ஒலிக்கும்."},
+      "body": {
+        "en": [
+          "When noon sakinah or tanween is followed by one of the six throat letters (ء ه ع ح غ خ), the noon is pronounced clearly from its own point of articulation, without lengthening its nasal sound and without merging it into the next letter.",
+          "The cpfair Tajweed colouring does not mark Izhar, because nothing extra is done to the letter. The examples below are well-known cases checked against the Quran text."
+        ],
+        "ta": [
+          "நூன் ஸாகினா அல்லது தன்வீனுக்குப் பின் ஆறு தொண்டை எழுத்துகளில் (ء ه ع ح غ خ) ஒன்று வந்தால், நூனை அதன் உச்சரிப்பிடத்திலிருந்து தெளிவாக ஓத வேண்டும்; மூக்கொலியை நீட்டவோ அடுத்த எழுத்துடன் இணைக்கவோ கூடாது.",
+          "இழ்ஹாரில் எழுத்துக்கு எதுவும் கூடுதலாகச் செய்யப்படாததால், தஜ்வீத் வண்ணக் குறியீட்டில் இது குறிக்கப்படுவதில்லை. கீழே உள்ள எடுத்துக்காட்டுகள் குர்ஆன் உரையுடன் சரிபார்க்கப்பட்ட பிரபலமான இடங்கள்."
+        ]
+      },
+      "letters": [
+        {"label": {"en": "Throat letters", "ta": "தொண்டை எழுத்துகள்"}, "letters": "ء ه ع ح غ خ"}
+      ],
+      "rules": [],
+      "examples": [
+        {"ref": "1:7", "words": "انعمت", "rule": "izhar"},
+        {"ref": "2:62", "words": "من امن", "rule": "izhar"},
+        {"ref": "106:4", "words": "من خوف", "rule": "izhar"},
+        {"ref": "2:10", "words": "عذاب اليم", "rule": "izhar"}
+      ]
+    },
+    {
+      "id": "idgham",
+      "level": "intermediate",
+      "nameAr": "الإدغام",
+      "title": {"en": "Idgham (merging)", "ta": "இத்ஃகாம் (இணைத்தல்)"},
+      "summary": {"en": "The noon merges into ي ر م ل و ن.", "ta": "நூன் ي ر م ل و ن உடன் இணையும்."},
+      "body": {
+        "en": [
+          "When noon sakinah or tanween is followed by one of the letters ي ر م ل و ن (remembered as يرملون), the noon merges into the next letter.",
+          "With ي ن م و the merging carries ghunnah for two counts: Idgham with ghunnah. With ل ر there is no ghunnah: Idgham without ghunnah.",
+          "Idgham happens only between two words. Inside one word the noon stays clear, as in the four words الدنيا، بنيان، صنوان، قنوان.",
+          "Idgham also happens between other letters that meet: Mutajanisayn, letters that share a point of articulation but differ in qualities (for example ت into ط), and Mutaqaribayn, letters whose points of articulation are close (for example ل into ر)."
+        ],
+        "ta": [
+          "நூன் ஸாகினா அல்லது தன்வீனுக்குப் பின் ي ر م ل و ن (يرملون) ஆகிய எழுத்துகளில் ஒன்று வந்தால், நூன் அடுத்த எழுத்துடன் இணைந்து விடும்.",
+          "ي ن م و ஆகியவற்றில் இரண்டு அசைவுகள் குன்னாவுடன் இணைக்க வேண்டும்: குன்னாவுடன் இத்ஃகாம். ل ر ஆகியவற்றில் குன்னா இல்லை: குன்னா இல்லாத இத்ஃகாம்.",
+          "இத்ஃகாம் இரண்டு சொற்களுக்கு இடையில் மட்டுமே நிகழும். ஒரே சொல்லுக்குள் நூன் தெளிவாகவே ஒலிக்கும்; எ.கா. الدنيا، بنيان، صنوان، قنوان ஆகிய நான்கு சொற்கள்.",
+          "மற்ற எழுத்துகளுக்கு இடையிலும் இத்ஃகாம் நிகழும்: முதஜானிஸைன் – ஒரே உச்சரிப்பிடம், வேறுபட்ட பண்புகள் கொண்ட எழுத்துகள் (எ.கா. ت → ط); முதகாரிபைன் – அருகிலுள்ள உச்சரிப்பிடங்கள் கொண்ட எழுத்துகள் (எ.கா. ل → ر)."
+        ]
+      },
+      "letters": [
+        {"label": {"en": "With ghunnah", "ta": "குன்னாவுடன்"}, "letters": "ي ن م و"},
+        {"label": {"en": "Without ghunnah", "ta": "குன்னா இல்லாமல்"}, "letters": "ل ر"}
+      ],
+      "rules": ["idghaam_ghunnah", "idghaam_no_ghunnah"],
+      "examples": []
+    },
+    {
+      "id": "iqlab",
+      "level": "beginner",
+      "nameAr": "الإقلاب",
+      "title": {"en": "Iqlab (changing into meem)", "ta": "இக்லாப் (மீமாக மாற்றுதல்)"},
+      "summary": {"en": "Before ب, the noon becomes a hidden meem.", "ta": "ب க்கு முன் நூன் மறைந்த மீமாக மாறும்."},
+      "body": {
+        "en": [
+          "When noon sakinah or tanween is followed by ب, the noon sound changes into a meem. The lips close lightly and the sound is held with ghunnah for two counts.",
+          "Many mushafs mark Iqlab with a small meem (ۢ) above or below the noon or tanween."
+        ],
+        "ta": [
+          "நூன் ஸாகினா அல்லது தன்வீனுக்குப் பின் ب வந்தால், நூனின் ஒலி மீமாக மாறும். உதடுகளை மெதுவாக மூடி இரண்டு அசைவுகள் குன்னாவுடன் ஓத வேண்டும்.",
+          "பல முஸ்ஹஃப்களில் நூன் அல்லது தன்வீனுக்கு மேலோ கீழோ சிறிய மீம் (ۢ) அடையாளத்தால் இக்லாப் குறிக்கப்படும்."
+        ]
+      },
+      "letters": [
+        {"label": {"en": "Letter", "ta": "எழுத்து"}, "letters": "ب"}
+      ],
+      "rules": ["iqlab"],
+      "examples": []
+    },
+    {
+      "id": "ikhfa",
+      "level": "intermediate",
+      "nameAr": "الإخفاء الحقيقي",
+      "title": {"en": "Ikhfa (hiding)", "ta": "இக்ஃபா (மறைத்தல்)"},
+      "summary": {"en": "Before 15 letters, the noon is hidden with ghunnah.", "ta": "15 எழுத்துகளுக்கு முன் நூன் குன்னாவுடன் மறைக்கப்படும்."},
+      "body": {
+        "en": [
+          "Before the remaining fifteen letters (ت ث ج د ذ ز س ش ص ض ط ظ ف ق ك), the noon is neither fully pronounced nor merged. It is hidden: the tongue prepares for the next letter while the nasal sound is held for two counts.",
+          "The ghunnah takes the heaviness of the following letter: fuller before ص ض ط ظ ق, lighter before the others."
+        ],
+        "ta": [
+          "மீதமுள்ள பதினைந்து எழுத்துகளுக்கு (ت ث ج د ذ ز س ش ص ض ط ظ ف ق ك) முன், நூன் முழுமையாக ஒலிக்கப்படுவதுமில்லை, இணைக்கப்படுவதுமில்லை. நாவு அடுத்த எழுத்துக்குத் தயாராக இருக்க, மூக்கொலி இரண்டு அசைவுகள் நீட்டப்படும்.",
+          "குன்னா அடுத்த எழுத்தின் கனத்தைப் பெறும்: ص ض ط ظ ق க்கு முன் கனமாகவும், மற்றவற்றுக்கு முன் மென்மையாகவும் இருக்கும்."
+        ]
+      },
+      "letters": [
+        {"label": {"en": "Ikhfa letters", "ta": "இக்ஃபா எழுத்துகள்"}, "letters": "ت ث ج د ذ ز س ش ص ض ط ظ ف ق ك"}
+      ],
+      "rules": ["ikhfa"],
+      "examples": []
+    },
+    {
+      "id": "meem_sakinah",
+      "level": "beginner",
+      "nameAr": "أحكام الميم الساكنة",
+      "title": {"en": "Meem Sakinah", "ta": "மீம் ஸாகினா"},
+      "summary": {"en": "Three rules: hiding, merging or clear.", "ta": "மூன்று விதிகள்: மறைத்தல், இணைத்தல், தெளிவு."},
+      "body": {
+        "en": [
+          "A meem sakinah (مْ) has three rules, decided by the letter that follows.",
+          "Ikhfa Shafawi: before ب, the meem is hidden with ghunnah for two counts.",
+          "Idgham Shafawi: before another م, the two meems merge with ghunnah for two counts.",
+          "Izhar Shafawi: before every other letter, the meem is pronounced clearly. Take particular care before و and ف, which are also made with the lips."
+        ],
+        "ta": [
+          "மீம் ஸாகினா (مْ) அடுத்து வரும் எழுத்தைப் பொறுத்து மூன்று விதிகளைக் கொண்டது.",
+          "இக்ஃபா ஷஃபவீ: ب க்கு முன், மீம் மறைக்கப்பட்டு இரண்டு அசைவுகள் குன்னாவுடன் ஓதப்படும்.",
+          "இத்ஃகாம் ஷஃபவீ: இன்னொரு م க்கு முன், இரண்டு மீம்களும் இரண்டு அசைவுகள் குன்னாவுடன் இணையும்.",
+          "இழ்ஹார் ஷஃபவீ: மற்ற எல்லா எழுத்துகளுக்கும் முன் மீம் தெளிவாக ஓதப்படும். உதடுகளால் ஒலிக்கப்படும் و, ف க்கு முன் கூடுதல் கவனம் தேவை."
+        ]
+      },
+      "letters": [
+        {"label": {"en": "Ikhfa Shafawi", "ta": "இக்ஃபா ஷஃபவீ"}, "letters": "ب"},
+        {"label": {"en": "Idgham Shafawi", "ta": "இத்ஃகாம் ஷஃபவீ"}, "letters": "م"}
+      ],
+      "rules": ["ikhfa_shafawi", "idghaam_shafawi"],
+      "examples": [
+        {"ref": "1:7", "words": "عليهم غير", "rule": "izhar_shafawi"},
+        {"ref": "105:1", "words": "الم تر", "rule": "izhar_shafawi"}
+      ]
+    },
+    {
+      "id": "ghunnah",
+      "level": "beginner",
+      "nameAr": "الغنة",
+      "title": {"en": "Ghunnah (nasal sound)", "ta": "குன்னா (மூக்கொலி)"},
+      "summary": {"en": "Noon and meem with shaddah: two counts.", "ta": "ஷத்தா உள்ள நூன், மீம்: இரண்டு அசைவுகள்."},
+      "body": {
+        "en": [
+          "Ghunnah is the nasal sound that comes from the nasal passage (al-khayshum). It belongs to the letters ن and م.",
+          "It is strongest on a noon or meem with shaddah (نّ مّ), which is always held for two counts, whether in the middle or at the end of a word."
+        ],
+        "ta": [
+          "குன்னா என்பது மூக்கின் உட்பகுதியிலிருந்து (அல்-கைஷூம்) வரும் மூக்கொலி ஆகும். இது ن, م ஆகிய எழுத்துகளுக்கு உரியது.",
+          "ஷத்தா உள்ள நூன், மீம் (نّ مّ) ஆகியவற்றில் இது மிக வலுவாக இருக்கும்; சொல்லின் நடுவிலோ இறுதியிலோ அவை எப்போதும் இரண்டு அசைவுகள் நீட்டப்படும்."
+        ]
+      },
+      "letters": [
+        {"label": {"en": "Letters", "ta": "எழுத்துகள்"}, "letters": "نّ مّ"}
+      ],
+      "rules": ["ghunnah"],
+      "examples": []
+    },
+    {
+      "id": "qalqalah",
+      "level": "beginner",
+      "nameAr": "القلقلة",
+      "title": {"en": "Qalqalah (echo)", "ta": "கல்கலா (எதிரொலி)"},
+      "summary": {"en": "A bounce on ق ط ب ج د with sukun.", "ta": "ஸுகூனுடன் வரும் ق ط ب ج د இல் அதிர்வு."},
+      "body": {
+        "en": [
+          "Qalqalah is a slight echoing bounce given to the letters ق ط ب ج د (remembered as قطب جد) when they carry sukun.",
+          "The bounce is stronger when the letter is at the end of a word where you stop (for example الفلق), and lighter in the middle of a word."
+        ],
+        "ta": [
+          "கல்கலா என்பது ق ط ب ج د (قطب جد) ஆகிய எழுத்துகள் ஸுகூனுடன் வரும்போது கொடுக்கப்படும் லேசான எதிரொலி அதிர்வு ஆகும்.",
+          "நிறுத்தும் இடத்தில் சொல்லின் இறுதியில் வந்தால் (எ.கா. الفلق) அதிர்வு வலுவாகவும், சொல்லின் நடுவில் வந்தால் லேசாகவும் இருக்கும்."
+        ]
+      },
+      "letters": [
+        {"label": {"en": "Qalqalah letters", "ta": "கல்கலா எழுத்துகள்"}, "letters": "ق ط ب ج د"}
+      ],
+      "rules": ["qalqalah"],
+      "examples": []
+    },
+    {
+      "id": "madd",
+      "level": "intermediate",
+      "nameAr": "المد",
+      "title": {"en": "Madd (lengthening)", "ta": "மத் (நீட்டுதல்)"},
+      "summary": {"en": "How long to hold a vowel: 2, 4, 5 or 6 counts.", "ta": "உயிரொலியை எவ்வளவு நீட்ட வேண்டும்: 2, 4, 5 அல்லது 6 அசைவுகள்."},
+      "body": {
+        "en": [
+          "Madd means lengthening a vowel. The madd letters are ا after fathah, و after dammah and ي after kasrah. Length is measured in counts (harakat).",
+          "Madd Tabi'i (natural): 2 counts, when no hamzah or sukun follows the madd letter.",
+          "Madd Muttasil (connected): a hamzah follows the madd letter in the same word, as in جَاءَ. It is held for 4 or 5 counts.",
+          "Madd Munfasil (separated): the madd letter ends one word and a hamzah begins the next. It is held for 4 or 5 counts in the common reading of Hafs.",
+          "Madd 'Arid lis-Sukun: when you stop on a word and a madd letter comes just before the last letter, as in الْعَالَمِينَ. It may be held for 2, 4 or 6 counts. Madd Leen is similar: و or ي with sukun after a fathah, before a letter you stop on, as in خَوْف.",
+          "Madd Lazim (necessary): a permanent sukun or shaddah follows the madd letter, as in الضَّالِّينَ and in letters such as الٓمٓ. It is always held for 6 counts."
+        ],
+        "ta": [
+          "மத் என்பது உயிரொலியை நீட்டுதல். ஃபத்ஹாவுக்குப் பின் ا, ளம்மாவுக்குப் பின் و, கஸ்ராவுக்குப் பின் ي ஆகியவை மத் எழுத்துகள். நீளம் அசைவுகளால் (ஹரகாத்) அளக்கப்படும்.",
+          "மத் தபீஈ (இயல்பானது): மத் எழுத்துக்குப் பின் ஹம்ஸாவோ ஸுகூனோ வராதபோது 2 அசைவுகள்.",
+          "மத் முத்தஸில் (இணைந்தது): ஒரே சொல்லில் மத் எழுத்துக்குப் பின் ஹம்ஸா வரும்; எ.கா. جَاءَ. 4 அல்லது 5 அசைவுகள் நீட்டப்படும்.",
+          "மத் முன்ஃபஸில் (பிரிந்தது): ஒரு சொல் மத் எழுத்துடன் முடிந்து அடுத்த சொல் ஹம்ஸாவுடன் தொடங்கும். ஹஃப்ஸ் ஓதலின் பொதுவான முறையில் 4 அல்லது 5 அசைவுகள்.",
+          "மத் ஆரிழ் லிஸ்ஸுகூன்: ஒரு சொல்லில் நிறுத்தும்போது இறுதி எழுத்துக்கு முன் மத் எழுத்து வந்தால்; எ.கா. الْعَالَمِينَ. 2, 4 அல்லது 6 அசைவுகள் நீட்டலாம். மத் லீன் இதைப் போன்றது: ஃபத்ஹாவுக்குப் பின் ஸுகூனுடன் வரும் و அல்லது ي, நிறுத்தும் எழுத்துக்கு முன்; எ.கா. خَوْف.",
+          "மத் லாஸிம் (கட்டாயமானது): மத் எழுத்துக்குப் பின் நிலையான ஸுகூன் அல்லது ஷத்தா வரும்; எ.கா. الضَّالِّينَ மற்றும் الٓمٓ போன்ற எழுத்துகள். எப்போதும் 6 அசைவுகள்."
+        ]
+      },
+      "letters": [
+        {"label": {"en": "Madd letters", "ta": "மத் எழுத்துகள்"}, "letters": "ا و ي"}
+      ],
+      "rules": ["madd_2", "madd_muttasil", "madd_munfasil", "madd_246", "madd_6"],
+      "examples": []
+    },
+    {
+      "id": "lam",
+      "level": "beginner",
+      "nameAr": "اللام الشمسية والقمرية",
+      "title": {"en": "Lam Shamsiyyah and Qamariyyah", "ta": "லாம் ஷம்ஸிய்யா மற்றும் கமரிய்யா"},
+      "summary": {"en": "When the lam of ال is silent or pronounced.", "ta": "ال இன் லாம் எப்போது ஒலிக்கும், எப்போது ஒலிக்காது."},
+      "body": {
+        "en": [
+          "The lam of the definite article ال is pronounced or silent depending on the letter after it.",
+          "Before the 14 moon letters (ا ب غ ح ج ك و خ ف ع ق ي م ه) it is pronounced clearly: Lam Qamariyyah, as in الْحَمْدُ.",
+          "Before the 14 sun letters (ت ث د ذ ر ز س ش ص ض ط ظ ل ن) it is silent and the next letter is doubled with shaddah: Lam Shamsiyyah, as in الشَّمْسِ.",
+          "In the Uthmani script the alif of ال is a hamzat al-wasl (ٱ). It is not pronounced when you read on from the previous word."
+        ],
+        "ta": [
+          "ال என்ற சுட்டுச் சொல்லின் லாம், அடுத்து வரும் எழுத்தைப் பொறுத்து ஒலிக்கும் அல்லது ஒலிக்காது.",
+          "14 சந்திர எழுத்துகளுக்கு (ا ب غ ح ج ك و خ ف ع ق ي م ه) முன் அது தெளிவாக ஒலிக்கும்: லாம் கமரிய்யா; எ.கா. الْحَمْدُ.",
+          "14 சூரிய எழுத்துகளுக்கு (ت ث د ذ ر ز س ش ص ض ط ظ ل ن) முன் அது ஒலிக்காது; அடுத்த எழுத்து ஷத்தாவுடன் இரட்டிக்கும்: லாம் ஷம்ஸிய்யா; எ.கா. الشَّمْسِ.",
+          "உஸ்மானி எழுத்து முறையில் ال இன் அலிஃப் ஹம்ஸதுல் வஸ்ல் (ٱ) ஆகும். முந்தைய சொல்லுடன் தொடர்ந்து ஓதும்போது அது ஒலிக்காது."
+        ]
+      },
+      "letters": [
+        {"label": {"en": "Moon letters", "ta": "சந்திர எழுத்துகள்"}, "letters": "ا ب غ ح ج ك و خ ف ع ق ي م ه"},
+        {"label": {"en": "Sun letters", "ta": "சூரிய எழுத்துகள்"}, "letters": "ت ث د ذ ر ز س ش ص ض ط ظ ل ن"}
+      ],
+      "rules": ["lam_shamsiyyah", "hamzat_wasl"],
+      "examples": [
+        {"ref": "1:2", "words": "الحمد", "rule": "lam_qamariyyah"},
+        {"ref": "101:1", "words": "القارعه", "rule": "lam_qamariyyah"},
+        {"ref": "113:1", "words": "الفلق", "rule": "lam_qamariyyah"}
+      ]
+    },
+    {
+      "id": "makharij",
+      "level": "advanced",
+      "nameAr": "مخارج الحروف",
+      "title": {"en": "Makharij al-Huroof (articulation points)", "ta": "மகாரிஜுல் ஹுரூஃப் (உச்சரிப்பிடங்கள்)"},
+      "summary": {"en": "Where each letter is pronounced from.", "ta": "ஒவ்வொரு எழுத்தும் எங்கிருந்து ஒலிக்கிறது."},
+      "body": {
+        "en": [
+          "Every letter has a point of articulation (makhraj). The scholars group them into five areas. Pronouncing each letter from its own makhraj keeps letters that sound alike, such as ح and ه, or س and ص, distinct."
+        ],
+        "ta": [
+          "ஒவ்வொரு எழுத்துக்கும் ஓர் உச்சரிப்பிடம் (மக்ரஜ்) உண்டு. அறிஞர்கள் இவற்றை ஐந்து பகுதிகளாகப் பிரிக்கின்றனர். ஒவ்வொரு எழுத்தையும் அதன் சொந்த மக்ரஜிலிருந்து ஒலிப்பதால், ح – ه, س – ص போன்ற ஒத்த ஒலியுள்ள எழுத்துகள் வேறுபட்டு ஒலிக்கும்."
+        ]
+      },
+      "sections": [
+        {"nameAr": "الجوف", "title": {"en": "Al-Jawf – the open space of the mouth and throat", "ta": "அல்-ஜவ்ஃப் – வாய் மற்றும் தொண்டையின் வெற்றிடம்"},
+         "text": {"en": "The madd letters: ا after fathah, و after dammah, ي after kasrah. Their sound ends when the breath ends.", "ta": "மத் எழுத்துகள்: ஃபத்ஹாவுக்குப் பின் ا, ளம்மாவுக்குப் பின் و, கஸ்ராவுக்குப் பின் ي. மூச்சு முடியும்போது இவற்றின் ஒலி முடியும்."},
+         "letters": "ا و ي"},
+        {"nameAr": "الحلق", "title": {"en": "Al-Halq – the throat", "ta": "அல்-ஹல்க் – தொண்டை"},
+         "text": {"en": "Deepest part: ء ه. Middle: ع ح. Nearest the mouth: غ خ.", "ta": "ஆழமான பகுதி: ء ه. நடுப்பகுதி: ع ح. வாய்க்கு அருகிலுள்ள பகுதி: غ خ."},
+         "letters": "ء ه ع ح غ خ"},
+        {"nameAr": "اللسان", "title": {"en": "Al-Lisan – the tongue", "ta": "அல்-லிஸான் – நாவு"},
+         "text": {"en": "Eighteen letters. Back of the tongue: ق ك. Middle: ج ش ي. Side edges: ض. Edge and tip: ل ن ر. Tip with the gum of the upper front teeth: ط د ت. Tip near the lower front teeth: ص س ز. Tip with the edges of the upper front teeth: ظ ذ ث.", "ta": "பதினெட்டு எழுத்துகள். நாவின் அடிப்பகுதி: ق ك. நடுப்பகுதி: ج ش ي. பக்க ஓரங்கள்: ض. ஓரமும் நுனியும்: ل ن ر. நுனியும் மேல் முன்பற்களின் ஈறும்: ط د ت. கீழ் முன்பற்களுக்கு அருகில் நுனி: ص س ز. நுனியும் மேல் முன்பற்களின் ஓரங்களும்: ظ ذ ث."},
+         "letters": "ق ك ج ش ي ض ل ن ر ط د ت ص س ز ظ ذ ث"},
+        {"nameAr": "الشفتان", "title": {"en": "Ash-Shafatan – the lips", "ta": "அஷ்-ஷஃபதான் – உதடுகள்"},
+         "text": {"en": "ف: inside of the lower lip with the edges of the upper front teeth. ب م: both lips together. و: both lips rounded, not closed.", "ta": "ف: கீழ் உதட்டின் உட்பகுதியும் மேல் முன்பற்களின் ஓரங்களும். ب م: இரு உதடுகளும் சேர்ந்து. و: இரு உதடுகளும் மூடாமல் குவிந்து."},
+         "letters": "ف ب م و"},
+        {"nameAr": "الخيشوم", "title": {"en": "Al-Khayshum – the nasal passage", "ta": "அல்-கைஷூம் – மூக்கின் உட்பகுதி"},
+         "text": {"en": "The source of ghunnah, the nasal sound of ن and م.", "ta": "ن, م ஆகியவற்றின் மூக்கொலியான குன்னாவின் மூலம்."},
+         "letters": "ن م"}
+      ],
+      "rules": [],
+      "examples": []
+    },
+    {
+      "id": "sifaat",
+      "level": "advanced",
+      "nameAr": "صفات الحروف",
+      "title": {"en": "Sifaat al-Huroof (letter qualities)", "ta": "ஸிஃபாதுல் ஹுரூஃப் (எழுத்துப் பண்புகள்)"},
+      "summary": {"en": "Qualities that give each letter its sound.", "ta": "ஒவ்வொரு எழுத்துக்கும் அதன் ஒலியைத் தரும் பண்புகள்."},
+      "body": {
+        "en": [
+          "Letters that share a makhraj are told apart by their qualities (sifaat). Some qualities come in opposite pairs; others have no opposite."
+        ],
+        "ta": [
+          "ஒரே மக்ரஜ் கொண்ட எழுத்துகள் அவற்றின் பண்புகளால் (ஸிஃபாத்) வேறுபடுகின்றன. சில பண்புகள் எதிரெதிர் ஜோடிகளாக வரும்; சிலவற்றுக்கு எதிர்ப் பண்பு இல்லை."
+        ]
+      },
+      "sections": [
+        {"nameAr": "الهمس / الجهر", "title": {"en": "Hams (breathy) / Jahr (voiced)", "ta": "ஹம்ஸ் (மூச்சொலி) / ஜஹ்ர் (குரலொலி)"},
+         "text": {"en": "Hams: breath flows with the letter – فحثه شخص سكت. Jahr: the breath is held back – all other letters.", "ta": "ஹம்ஸ்: எழுத்துடன் மூச்சு வெளியேறும் – فحثه شخص سكت. ஜஹ்ர்: மூச்சு தடுக்கப்படும் – மற்ற எல்லா எழுத்துகளும்."},
+         "letters": "ف ح ث ه ش خ ص س ك ت"},
+        {"nameAr": "الشدة / التوسط / الرخاوة", "title": {"en": "Shiddah (strong) / Tawassut (between) / Rakhawah (soft)", "ta": "ஷித்தா (கடினம்) / தவஸ்ஸுத் (இடைநிலை) / ரகாவா (மென்மை)"},
+         "text": {"en": "Shiddah: the sound stops completely – أجد قط بكت. Tawassut: the sound partly flows – لن عمر. Rakhawah: the sound flows – all other letters.", "ta": "ஷித்தா: ஒலி முழுமையாக நிற்கும் – أجد قط بكت. தவஸ்ஸுத்: ஒலி பகுதியாகத் தொடரும் – لن عمر. ரகாவா: ஒலி தொடர்ந்து ஓடும் – மற்ற எல்லா எழுத்துகளும்."},
+         "letters": "ء ج د ق ط ب ك ت"},
+        {"nameAr": "الاستعلاء / الاستفال", "title": {"en": "Isti'la (raised) / Istifal (lowered)", "ta": "இஸ்திஃலா (உயர்த்துதல்) / இஸ்திஃபால் (தாழ்த்துதல்)"},
+         "text": {"en": "Isti'la: the back of the tongue rises, giving a full, heavy sound – خص ضغط قظ. Istifal: the tongue stays low – all other letters.", "ta": "இஸ்திஃலா: நாவின் பின்பகுதி உயர்ந்து கனமான ஒலி தரும் – خص ضغط قظ. இஸ்திஃபால்: நாவு தாழ்ந்தே இருக்கும் – மற்ற எல்லா எழுத்துகளும்."},
+         "letters": "خ ص ض غ ط ق ظ"},
+        {"nameAr": "الإطباق / الانفتاح", "title": {"en": "Itbaq (closed) / Infitah (open)", "ta": "இத்பாக் (மூடுதல்) / இன்ஃபிதாஹ் (திறத்தல்)"},
+         "text": {"en": "Itbaq: the tongue presses against the roof of the mouth – ص ض ط ظ. Infitah: a gap remains – all other letters.", "ta": "இத்பாக்: நாவு மேல் அண்ணத்துடன் அழுந்தும் – ص ض ط ظ. இன்ஃபிதாஹ்: இடைவெளி இருக்கும் – மற்ற எல்லா எழுத்துகளும்."},
+         "letters": "ص ض ط ظ"},
+        {"nameAr": "الإذلاق / الإصمات", "title": {"en": "Idhlaq (fluent) / Ismat (restrained)", "ta": "இத்லாக் (எளிதானது) / இஸ்மாத் (கட்டுப்பட்டது)"},
+         "text": {"en": "Idhlaq: easy, quick letters from the tip of the tongue and the lips – فر من لب. Ismat: all other letters.", "ta": "இத்லாக்: நாவின் நுனியிலிருந்தும் உதடுகளிலிருந்தும் எளிதாக வரும் எழுத்துகள் – فر من لب. இஸ்மாத்: மற்ற எல்லா எழுத்துகளும்."},
+         "letters": "ف ر م ن ل ب"},
+        {"nameAr": "صفات لا ضد لها", "title": {"en": "Qualities without an opposite", "ta": "எதிர்ப் பண்பு இல்லாதவை"},
+         "text": {"en": "Safir (whistle): ص ز س. Qalqalah (echo): ق ط ب ج د. Leen (softness): و ي with sukun after fathah. Inhiraf (inclining): ل ر. Takrir (repetition, kept light): ر. Tafashshi (spreading): ش. Istitalah (extension along the tongue's edge): ض.", "ta": "ஸஃபீர் (சீழ்க்கை): ص ز س. கல்கலா (எதிரொலி): ق ط ب ج د. லீன் (மென்மை): ஃபத்ஹாவுக்குப் பின் ஸுகூனுடன் و ي. இன்ஹிராஃப் (சாய்தல்): ل ر. தக்ரீர் (மீளொலி, லேசாக): ر. தஃபஷ்ஷீ (பரவுதல்): ش. இஸ்திதாலா (நாவோரம் நீளுதல்): ض."},
+         "letters": "ص ز س ق ط ب ج د ل ر ش ض"}
+      ],
+      "rules": [],
+      "examples": []
+    }
+  ]
+}

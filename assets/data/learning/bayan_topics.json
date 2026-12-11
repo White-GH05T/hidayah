@@ -1,0 +1,106 @@
+{
+  "reviewStatus": "pending",
+  "reviewNote": "Topic descriptions prepared for Hidayah, awaiting scholar review. Reading materials are Quran verses shown from the app's verified text and translations. Lectures are added by the user, or will come from a verified content provider; none are bundled.",
+  "topics": [
+    {
+      "id": "tawheed", "icon": "tawheed",
+      "nameAr": "التوحيد", "title": {"en": "Tawheed", "ta": "தவ்ஹீத்"},
+      "description": {
+        "en": "The oneness of Allah: that He alone is the Creator and Lord, that He alone deserves worship, and that His names and attributes are unique to Him.",
+        "ta": "அல்லாஹ்வின் ஏகத்துவம்: அவன் ஒருவனே படைப்பாளனும் இறைவனும்; அவன் ஒருவனே வணக்கத்திற்குரியவன்; அவனுடைய பெயர்களும் பண்புகளும் அவனுக்கே உரியவை."
+      },
+      "verses": ["112:1-4", "2:255", "59:22-24"],
+      "hadithSearch": {"en": "worship", "ta": "வணக்க"}
+    },
+    {
+      "id": "salah", "icon": "salah",
+      "nameAr": "الصلاة", "title": {"en": "Salah", "ta": "தொழுகை"},
+      "description": {
+        "en": "The five daily prayers: their place in a Muslim's life, preparing for them, praying with presence of heart, and guarding them on time.",
+        "ta": "ஐவேளைத் தொழுகை: முஸ்லிமின் வாழ்வில் அதன் இடம், அதற்கான தயாரிப்பு, உள்ளச்சத்துடன் தொழுதல், உரிய நேரத்தில் பேணுதல்."
+      },
+      "verses": ["20:14", "29:45", "2:45", "23:1-2"],
+      "hadithSearch": {"en": "prayer", "ta": "தொழுகை"}
+    },
+    {
+      "id": "sabr", "icon": "sabr",
+      "nameAr": "الصبر", "title": {"en": "Sabr (patience)", "ta": "ஸப்ர் (பொறுமை)"},
+      "description": {
+        "en": "Patience in obeying Allah, in staying away from sin, and in facing hardship, and the reward promised to the patient.",
+        "ta": "அல்லாஹ்வுக்குக் கீழ்ப்படிவதிலும், பாவத்திலிருந்து விலகுவதிலும், சோதனைகளை எதிர்கொள்வதிலும் பொறுமை; பொறுமையாளர்களுக்கு வாக்களிக்கப்பட்ட கூலி."
+      },
+      "verses": ["2:153", "2:155-157", "39:10", "103:1-3"],
+      "hadithSearch": {"en": "patience", "ta": "பொறுமை"}
+    },
+    {
+      "id": "akhlaq", "icon": "akhlaq",
+      "nameAr": "الأخلاق", "title": {"en": "Akhlaq (character)", "ta": "அக்லாக் (நற்பண்பு)"},
+      "description": {
+        "en": "Good character: truthfulness, humility, kindness and keeping one's tongue from mockery, suspicion and backbiting.",
+        "ta": "நற்பண்பு: உண்மை பேசுதல், பணிவு, கனிவு, கேலி, சந்தேகம், புறம் பேசுதல் ஆகியவற்றிலிருந்து நாவைக் காத்தல்."
+      },
+      "verses": ["68:4", "49:11-12", "31:18-19"],
+      "hadithSearch": {"en": "character", "ta": "நற்குண"}
+    },
+    {
+      "id": "family", "icon": "family",
+      "nameAr": "الأسرة", "title": {"en": "Family", "ta": "குடும்பம்"},
+      "description": {
+        "en": "Marriage, mercy between spouses, keeping family ties and the rights of relatives.",
+        "ta": "திருமணம், வாழ்க்கைத் துணைகளுக்கிடையிலான அன்பும் கருணையும், உறவைப் பேணுதல், உறவினர்களின் உரிமைகள்."
+      },
+      "verses": ["30:21", "4:1", "25:74"],
+      "hadithSearch": {"en": "kinship", "ta": "உறவு"}
+    },
+    {
+      "id": "parenting", "icon": "parenting",
+      "nameAr": "تربية الأولاد", "title": {"en": "Parenting", "ta": "பிள்ளை வளர்ப்பு"},
+      "description": {
+        "en": "Raising children with faith and good manners, and the duty of kindness to one's own parents.",
+        "ta": "பிள்ளைகளை இறைநம்பிக்கையுடனும் நல்லொழுக்கத்துடனும் வளர்த்தல்; தம் பெற்றோருக்கு நன்மை செய்யும் கடமை."
+      },
+      "verses": ["66:6", "31:13-17", "17:23-24"],
+      "hadithSearch": {"en": "parents", "ta": "பெற்றோர்"}
+    },
+    {
+      "id": "history", "icon": "history",
+      "nameAr": "التاريخ الإسلامي", "title": {"en": "Islamic History", "ta": "இஸ்லாமிய வரலாறு"},
+      "description": {
+        "en": "The stories of the prophets and the nations before us, and the lessons the Quran draws from them.",
+        "ta": "நபிமார்களின் வரலாறுகளும் நமக்கு முன் வாழ்ந்த சமுதாயங்களின் வரலாறுகளும், அவற்றிலிருந்து குர்ஆன் கற்றுத் தரும் படிப்பினைகளும்."
+      },
+      "verses": ["12:111", "3:137"],
+      "hadithSearch": {"en": "prophets", "ta": "நபிமார்"}
+    },
+    {
+      "id": "quran", "icon": "quran",
+      "nameAr": "القرآن", "title": {"en": "Quran", "ta": "குர்ஆன்"},
+      "description": {
+        "en": "The Book of Allah: reciting it, reflecting on it, understanding it and acting on it.",
+        "ta": "அல்லாஹ்வின் வேதம்: அதை ஓதுதல், சிந்தித்தல், புரிந்துகொள்ளுதல், அதன்படி நடத்தல்."
+      },
+      "verses": ["2:2", "17:9", "38:29", "54:17"],
+      "hadithSearch": {"en": "Quran", "ta": "குர்ஆன்"}
+    },
+    {
+      "id": "hadith", "icon": "hadith",
+      "nameAr": "الحديث", "title": {"en": "Hadith and Sunnah", "ta": "ஹதீஸ் மற்றும் சுன்னா"},
+      "description": {
+        "en": "The sayings and example of the Prophet ﷺ, their place alongside the Quran, and following his way.",
+        "ta": "நபி (ஸல்) அவர்களின் சொற்களும் முன்மாதிரியும், குர்ஆனுடன் அவற்றின் இடம், அவர்களின் வழியைப் பின்பற்றுதல்."
+      },
+      "verses": ["33:21", "59:7", "53:3-4"],
+      "hadithSearch": {"en": "Sunnah", "ta": "சுன்னா"}
+    },
+    {
+      "id": "daily", "icon": "daily",
+      "nameAr": "الحياة اليومية", "title": {"en": "Daily Islamic Life", "ta": "அன்றாட இஸ்லாமிய வாழ்க்கை"},
+      "description": {
+        "en": "Remembering Allah through the day, earning a lawful living, and seeking good in this life and the next.",
+        "ta": "நாள் முழுவதும் அல்லாஹ்வை நினைவுகூர்தல், ஹலாலான முறையில் சம்பாதித்தல், இம்மையிலும் மறுமையிலும் நன்மையை நாடுதல்."
+      },
+      "verses": ["13:28", "62:10", "2:201"],
+      "hadithSearch": {"en": "remembrance", "ta": "திக்ர்"}
+    }
+  ]
+}

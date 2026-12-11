@@ -1,0 +1,7 @@
+# Copy to android/key.properties (ignored by git) and fill in.
+# Create the upload key once with:
+#   keytool -genkey -v -keystore ~/al-tawheed-upload.jks -keyalg RSA -keysize 2048 -validity 10000 -alias upload
+storeFile=/absolute/path/to/al-tawheed-upload.jks
+storePassword=
+keyAlias=upload
+keyPassword=

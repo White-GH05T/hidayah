@@ -1,0 +1,893 @@
+{
+ "reviewStatus": "pending",
+ "reviewNote": "Prepared for Hidayah. Vocabulary glosses and letter descriptions await review by a qualified Arabic teacher. Every Quranic word, its count and its example verse are read from the Tanzil text in the app.",
+ "letters": [
+  {
+   "letter": "ا",
+   "nameAr": "ألف",
+   "name": "Alif",
+   "sound": "ʾ",
+   "makhraj": "jawf",
+   "connects": false,
+   "recitedIn": "2:1"
+  },
+  {
+   "letter": "ب",
+   "nameAr": "باء",
+   "name": "Bāʾ",
+   "sound": "b",
+   "makhraj": "lips",
+   "connects": true
+  },
+  {
+   "letter": "ت",
+   "nameAr": "تاء",
+   "name": "Tāʾ",
+   "sound": "t",
+   "makhraj": "tongue",
+   "connects": true
+  },
+  {
+   "letter": "ث",
+   "nameAr": "ثاء",
+   "name": "Thāʾ",
+   "sound": "th",
+   "makhraj": "tongue",
+   "connects": true
+  },
+  {
+   "letter": "ج",
+   "nameAr": "جيم",
+   "name": "Jīm",
+   "sound": "j",
+   "makhraj": "tongue",
+   "connects": true
+  },
+  {
+   "letter": "ح",
+   "nameAr": "حاء",
+   "name": "Ḥāʾ",
+   "sound": "ḥ",
+   "makhraj": "throat",
+   "connects": true,
+   "recitedIn": "40:1"
+  },
+  {
+   "letter": "خ",
+   "nameAr": "خاء",
+   "name": "Khāʾ",
+   "sound": "kh",
+   "makhraj": "throat",
+   "connects": true
+  },
+  {
+   "letter": "د",
+   "nameAr": "دال",
+   "name": "Dāl",
+   "sound": "d",
+   "makhraj": "tongue",
+   "connects": false
+  },
+  {
+   "letter": "ذ",
+   "nameAr": "ذال",
+   "name": "Dhāl",
+   "sound": "dh",
+   "makhraj": "tongue",
+   "connects": false
+  },
+  {
+   "letter": "ر",
+   "nameAr": "راء",
+   "name": "Rāʾ",
+   "sound": "r",
+   "makhraj": "tongue",
+   "connects": false,
+   "recitedIn": "10:1"
+  },
+  {
+   "letter": "ز",
+   "nameAr": "زاي",
+   "name": "Zāy",
+   "sound": "z",
+   "makhraj": "tongue",
+   "connects": false
+  },
+  {
+   "letter": "س",
+   "nameAr": "سين",
+   "name": "Sīn",
+   "sound": "s",
+   "makhraj": "tongue",
+   "connects": true,
+   "recitedIn": "36:1"
+  },
+  {
+   "letter": "ش",
+   "nameAr": "شين",
+   "name": "Shīn",
+   "sound": "sh",
+   "makhraj": "tongue",
+   "connects": true
+  },
+  {
+   "letter": "ص",
+   "nameAr": "صاد",
+   "name": "Ṣād",
+   "sound": "ṣ",
+   "makhraj": "tongue",
+   "connects": true,
+   "recitedIn": "38:1"
+  },
+  {
+   "letter": "ض",
+   "nameAr": "ضاد",
+   "name": "Ḍād",
+   "sound": "ḍ",
+   "makhraj": "tongue",
+   "connects": true
+  },
+  {
+   "letter": "ط",
+   "nameAr": "طاء",
+   "name": "Ṭāʾ",
+   "sound": "ṭ",
+   "makhraj": "tongue",
+   "connects": true,
+   "recitedIn": "20:1"
+  },
+  {
+   "letter": "ظ",
+   "nameAr": "ظاء",
+   "name": "Ẓāʾ",
+   "sound": "ẓ",
+   "makhraj": "tongue",
+   "connects": true
+  },
+  {
+   "letter": "ع",
+   "nameAr": "عين",
+   "name": "ʿAyn",
+   "sound": "ʿ",
+   "makhraj": "throat",
+   "connects": true,
+   "recitedIn": "19:1"
+  },
+  {
+   "letter": "غ",
+   "nameAr": "غين",
+   "name": "Ghayn",
+   "sound": "gh",
+   "makhraj": "throat",
+   "connects": true
+  },
+  {
+   "letter": "ف",
+   "nameAr": "فاء",
+   "name": "Fāʾ",
+   "sound": "f",
+   "makhraj": "lips",
+   "connects": true
+  },
+  {
+   "letter": "ق",
+   "nameAr": "قاف",
+   "name": "Qāf",
+   "sound": "q",
+   "makhraj": "tongue",
+   "connects": true,
+   "recitedIn": "50:1"
+  },
+  {
+   "letter": "ك",
+   "nameAr": "كاف",
+   "name": "Kāf",
+   "sound": "k",
+   "makhraj": "tongue",
+   "connects": true,
+   "recitedIn": "19:1"
+  },
+  {
+   "letter": "ل",
+   "nameAr": "لام",
+   "name": "Lām",
+   "sound": "l",
+   "makhraj": "tongue",
+   "connects": true,
+   "recitedIn": "2:1"
+  },
+  {
+   "letter": "م",
+   "nameAr": "ميم",
+   "name": "Mīm",
+   "sound": "m",
+   "makhraj": "lips",
+   "connects": true,
+   "recitedIn": "2:1"
+  },
+  {
+   "letter": "ن",
+   "nameAr": "نون",
+   "name": "Nūn",
+   "sound": "n",
+   "makhraj": "tongue",
+   "connects": true,
+   "recitedIn": "68:1"
+  },
+  {
+   "letter": "ه",
+   "nameAr": "هاء",
+   "name": "Hāʾ",
+   "sound": "h",
+   "makhraj": "throat",
+   "connects": true,
+   "recitedIn": "19:1"
+  },
+  {
+   "letter": "و",
+   "nameAr": "واو",
+   "name": "Wāw",
+   "sound": "w",
+   "makhraj": "lips",
+   "connects": false
+  },
+  {
+   "letter": "ي",
+   "nameAr": "ياء",
+   "name": "Yāʾ",
+   "sound": "y",
+   "makhraj": "tongue",
+   "connects": true,
+   "recitedIn": "36:1"
+  }
+ ],
+ "harakat": [
+  {
+   "id": "fatha",
+   "mark": "َ",
+   "nameAr": "فتحة",
+   "name": "Fathah",
+   "sound": "a",
+   "example": "بَ",
+   "translit": "ba",
+   "en": "A short 'a' sound. Written above the letter.",
+   "ta": "குறுகிய 'அ' ஒலி. எழுத்தின் மேல் எழுதப்படும்."
+  },
+  {
+   "id": "kasra",
+   "mark": "ِ",
+   "nameAr": "كسرة",
+   "name": "Kasrah",
+   "sound": "i",
+   "example": "بِ",
+   "translit": "bi",
+   "en": "A short 'i' sound. Written below the letter.",
+   "ta": "குறுகிய 'இ' ஒலி. எழுத்தின் கீழ் எழுதப்படும்."
+  },
+  {
+   "id": "damma",
+   "mark": "ُ",
+   "nameAr": "ضمة",
+   "name": "Dammah",
+   "sound": "u",
+   "example": "بُ",
+   "translit": "bu",
+   "en": "A short 'u' sound. Written above the letter.",
+   "ta": "குறுகிய 'உ' ஒலி. எழுத்தின் மேல் எழுதப்படும்."
+  },
+  {
+   "id": "sukun",
+   "mark": "ْ",
+   "nameAr": "سكون",
+   "name": "Sukun",
+   "sound": "",
+   "example": "أَبْ",
+   "translit": "ab",
+   "en": "No vowel: the letter closes the syllable before it.",
+   "ta": "உயிர்க்குறி இல்லை: முந்தைய அசையுடன் எழுத்து முடியும்."
+  },
+  {
+   "id": "shadda",
+   "mark": "ّ",
+   "nameAr": "شدة",
+   "name": "Shaddah",
+   "sound": "",
+   "example": "أَبَّ",
+   "translit": "abba",
+   "en": "The letter is doubled: once with sukun, then with its vowel.",
+   "ta": "எழுத்து இரட்டிக்கும்: முதலில் ஸுகூனுடன், பிறகு அதன் உயிர்க்குறியுடன்."
+  },
+  {
+   "id": "tanween_fath",
+   "mark": "ً",
+   "nameAr": "تنوين الفتح",
+   "name": "Tanween fath",
+   "sound": "an",
+   "example": "بً",
+   "translit": "ban",
+   "en": "Fathah doubled: 'an' at the end of a noun.",
+   "ta": "இரட்டை ஃபத்ஹா: பெயர்ச்சொல்லின் இறுதியில் 'அன்'."
+  },
+  {
+   "id": "tanween_kasr",
+   "mark": "ٍ",
+   "nameAr": "تنوين الكسر",
+   "name": "Tanween kasr",
+   "sound": "in",
+   "example": "بٍ",
+   "translit": "bin",
+   "en": "Kasrah doubled: 'in' at the end of a noun.",
+   "ta": "இரட்டை கஸ்ரா: பெயர்ச்சொல்லின் இறுதியில் 'இன்'."
+  },
+  {
+   "id": "tanween_damm",
+   "mark": "ٌ",
+   "nameAr": "تنوين الضم",
+   "name": "Tanween damm",
+   "sound": "un",
+   "example": "بٌ",
+   "translit": "bun",
+   "en": "Dammah doubled: 'un' at the end of a noun.",
+   "ta": "இரட்டை ளம்மா: பெயர்ச்சொல்லின் இறுதியில் 'உன்'."
+  },
+  {
+   "id": "madd_alif",
+   "mark": "",
+   "nameAr": "مد بالألف",
+   "name": "Long ā",
+   "sound": "ā",
+   "example": "بَا",
+   "translit": "bā",
+   "en": "Fathah followed by alif: hold 'a' for two counts.",
+   "ta": "ஃபத்ஹாவுக்குப் பின் அலிஃப்: 'ஆ' என இரண்டு அசைவுகள் நீட்டவும்."
+  },
+  {
+   "id": "madd_ya",
+   "mark": "",
+   "nameAr": "مد بالياء",
+   "name": "Long ī",
+   "sound": "ī",
+   "example": "بِي",
+   "translit": "bī",
+   "en": "Kasrah followed by yaʾ: hold 'i' for two counts.",
+   "ta": "கஸ்ராவுக்குப் பின் யா: 'ஈ' என இரண்டு அசைவுகள் நீட்டவும்."
+  },
+  {
+   "id": "madd_waw",
+   "mark": "",
+   "nameAr": "مد بالواو",
+   "name": "Long ū",
+   "sound": "ū",
+   "example": "بُو",
+   "translit": "bū",
+   "en": "Dammah followed by waw: hold 'u' for two counts.",
+   "ta": "ளம்மாவுக்குப் பின் வாவ்: 'ஊ' என இரண்டு அசைவுகள் நீட்டவும்."
+  }
+ ],
+ "joiningWords": [
+  "بسم",
+  "الله",
+  "رب",
+  "قل",
+  "هو",
+  "احد",
+  "الناس",
+  "الكتاب",
+  "الارض",
+  "يوم",
+  "خلق",
+  "النار",
+  "قلوبهم",
+  "العالمين"
+ ],
+ "reading": [
+  {
+   "id": "r_112",
+   "level": "beginner",
+   "surah": 112,
+   "from": 1,
+   "to": 4
+  },
+  {
+   "id": "r_113",
+   "level": "beginner",
+   "surah": 113,
+   "from": 1,
+   "to": 5
+  },
+  {
+   "id": "r_114",
+   "level": "beginner",
+   "surah": 114,
+   "from": 1,
+   "to": 6
+  },
+  {
+   "id": "r_108",
+   "level": "beginner",
+   "surah": 108,
+   "from": 1,
+   "to": 3
+  },
+  {
+   "id": "r_103",
+   "level": "beginner",
+   "surah": 103,
+   "from": 1,
+   "to": 3
+  },
+  {
+   "id": "r_1",
+   "level": "intermediate",
+   "surah": 1,
+   "from": 1,
+   "to": 7
+  },
+  {
+   "id": "r_105",
+   "level": "intermediate",
+   "surah": 105,
+   "from": 1,
+   "to": 5
+  },
+  {
+   "id": "r_106",
+   "level": "intermediate",
+   "surah": 106,
+   "from": 1,
+   "to": 4
+  },
+  {
+   "id": "r_107",
+   "level": "intermediate",
+   "surah": 107,
+   "from": 1,
+   "to": 7
+  },
+  {
+   "id": "r_97",
+   "level": "intermediate",
+   "surah": 97,
+   "from": 1,
+   "to": 5
+  },
+  {
+   "id": "r_2_255",
+   "level": "advanced",
+   "surah": 2,
+   "from": 255,
+   "to": 255
+  },
+  {
+   "id": "r_2_285",
+   "level": "advanced",
+   "surah": 2,
+   "from": 285,
+   "to": 286
+  },
+  {
+   "id": "r_59_22",
+   "level": "advanced",
+   "surah": 59,
+   "from": 22,
+   "to": 24
+  },
+  {
+   "id": "r_67",
+   "level": "advanced",
+   "surah": 67,
+   "from": 1,
+   "to": 5
+  }
+ ],
+ "vocabulary": [
+  {
+   "word": "الله",
+   "level": "beginner",
+   "en": "Allah",
+   "ta": "அல்லாஹ்"
+  },
+  {
+   "word": "رب",
+   "level": "beginner",
+   "en": "Lord",
+   "ta": "இறைவன்"
+  },
+  {
+   "word": "في",
+   "level": "beginner",
+   "en": "in",
+   "ta": "-இல் (உள்ளே)"
+  },
+  {
+   "word": "علي",
+   "level": "beginner",
+   "en": "on, upon",
+   "ta": "மீது"
+  },
+  {
+   "word": "الي",
+   "level": "beginner",
+   "en": "to, towards",
+   "ta": "-இடம், பக்கம்"
+  },
+  {
+   "word": "عن",
+   "level": "beginner",
+   "en": "about; away from",
+   "ta": "பற்றி; -இலிருந்து"
+  },
+  {
+   "word": "لا",
+   "level": "beginner",
+   "en": "no, not",
+   "ta": "இல்லை, வேண்டாம்"
+  },
+  {
+   "word": "لم",
+   "level": "beginner",
+   "en": "did not",
+   "ta": "இல்லை (கடந்த கால மறுப்பு)"
+  },
+  {
+   "word": "ثم",
+   "level": "beginner",
+   "en": "then",
+   "ta": "பின்னர்"
+  },
+  {
+   "word": "او",
+   "level": "beginner",
+   "en": "or",
+   "ta": "அல்லது"
+  },
+  {
+   "word": "كل",
+   "level": "beginner",
+   "en": "every, all",
+   "ta": "ஒவ்வொரு, அனைத்தும்"
+  },
+  {
+   "word": "هو",
+   "level": "beginner",
+   "en": "he",
+   "ta": "அவன், அவர்"
+  },
+  {
+   "word": "نحن",
+   "level": "beginner",
+   "en": "we",
+   "ta": "நாம், நாங்கள்"
+  },
+  {
+   "word": "هذا",
+   "level": "beginner",
+   "en": "this",
+   "ta": "இது"
+  },
+  {
+   "word": "ذلك",
+   "level": "beginner",
+   "en": "that",
+   "ta": "அது"
+  },
+  {
+   "word": "الذي",
+   "level": "beginner",
+   "en": "who, the one who",
+   "ta": "எவர் (ஒருமை)"
+  },
+  {
+   "word": "الذين",
+   "level": "beginner",
+   "en": "those who",
+   "ta": "எவர்கள்"
+  },
+  {
+   "word": "الحمد",
+   "level": "beginner",
+   "en": "the praise",
+   "ta": "புகழ்"
+  },
+  {
+   "word": "اذا",
+   "level": "beginner",
+   "en": "when",
+   "ta": "-போது"
+  },
+  {
+   "word": "كيف",
+   "level": "beginner",
+   "en": "how",
+   "ta": "எப்படி"
+  },
+  {
+   "word": "قبل",
+   "level": "beginner",
+   "en": "before",
+   "ta": "முன்"
+  },
+  {
+   "word": "بعد",
+   "level": "beginner",
+   "en": "after",
+   "ta": "பின்"
+  },
+  {
+   "word": "عند",
+   "level": "beginner",
+   "en": "with, near",
+   "ta": "இடம், அருகில்"
+  },
+  {
+   "word": "حتي",
+   "level": "beginner",
+   "en": "until",
+   "ta": "வரை"
+  },
+  {
+   "word": "يوم",
+   "level": "intermediate",
+   "en": "day",
+   "ta": "நாள்"
+  },
+  {
+   "word": "الارض",
+   "level": "intermediate",
+   "en": "the earth",
+   "ta": "பூமி"
+  },
+  {
+   "word": "السماوات",
+   "level": "intermediate",
+   "en": "the heavens",
+   "ta": "வானங்கள்"
+  },
+  {
+   "word": "السما",
+   "level": "intermediate",
+   "en": "the sky, heaven",
+   "ta": "வானம்"
+  },
+  {
+   "word": "الناس",
+   "level": "intermediate",
+   "en": "the people, mankind",
+   "ta": "மனிதர்கள்"
+  },
+  {
+   "word": "قوم",
+   "level": "intermediate",
+   "en": "people, nation",
+   "ta": "சமுதாயம்"
+  },
+  {
+   "word": "الكتاب",
+   "level": "intermediate",
+   "en": "the Book",
+   "ta": "வேதம்"
+  },
+  {
+   "word": "الحق",
+   "level": "intermediate",
+   "en": "the truth",
+   "ta": "சத்தியம், உண்மை"
+  },
+  {
+   "word": "خير",
+   "level": "intermediate",
+   "en": "good; better",
+   "ta": "நன்மை; சிறந்தது"
+  },
+  {
+   "word": "عذاب",
+   "level": "intermediate",
+   "en": "punishment",
+   "ta": "வேதனை"
+  },
+  {
+   "word": "النار",
+   "level": "intermediate",
+   "en": "the Fire",
+   "ta": "நரக நெருப்பு"
+  },
+  {
+   "word": "جهنم",
+   "level": "intermediate",
+   "en": "Hell",
+   "ta": "நரகம்"
+  },
+  {
+   "word": "جنات",
+   "level": "intermediate",
+   "en": "gardens (of Paradise)",
+   "ta": "சொர்க்கச் சோலைகள்"
+  },
+  {
+   "word": "الدنيا",
+   "level": "intermediate",
+   "en": "this worldly life",
+   "ta": "இவ்வுலக வாழ்க்கை"
+  },
+  {
+   "word": "الاخره",
+   "level": "intermediate",
+   "en": "the Hereafter",
+   "ta": "மறுமை"
+  },
+  {
+   "word": "القيامه",
+   "level": "intermediate",
+   "en": "the Resurrection",
+   "ta": "மறுமை (கியாமத்)"
+  },
+  {
+   "word": "الحياه",
+   "level": "intermediate",
+   "en": "life",
+   "ta": "வாழ்க்கை"
+  },
+  {
+   "word": "سبيل",
+   "level": "intermediate",
+   "en": "way, path",
+   "ta": "பாதை"
+  },
+  {
+   "word": "العالمين",
+   "level": "intermediate",
+   "en": "the worlds",
+   "ta": "அகிலங்கள்"
+  },
+  {
+   "word": "الشيطان",
+   "level": "intermediate",
+   "en": "Satan",
+   "ta": "ஷைத்தான்"
+  },
+  {
+   "word": "الصلاه",
+   "level": "intermediate",
+   "en": "the prayer",
+   "ta": "தொழுகை"
+  },
+  {
+   "word": "رسول",
+   "level": "intermediate",
+   "en": "messenger",
+   "ta": "தூதர்"
+  },
+  {
+   "word": "الجنه",
+   "level": "intermediate",
+   "en": "Paradise",
+   "ta": "சொர்க்கம்"
+  },
+  {
+   "word": "نفس",
+   "level": "intermediate",
+   "en": "soul, self",
+   "ta": "ஆன்மா"
+  },
+  {
+   "word": "الليل",
+   "level": "intermediate",
+   "en": "the night",
+   "ta": "இரவு"
+  },
+  {
+   "word": "الموت",
+   "level": "intermediate",
+   "en": "death",
+   "ta": "மரணம்"
+  },
+  {
+   "word": "قال",
+   "level": "advanced",
+   "en": "he said",
+   "ta": "அவர் கூறினார்"
+  },
+  {
+   "word": "قالوا",
+   "level": "advanced",
+   "en": "they said",
+   "ta": "அவர்கள் கூறினார்கள்"
+  },
+  {
+   "word": "قل",
+   "level": "advanced",
+   "en": "say!",
+   "ta": "(நபியே!) கூறுவீராக"
+  },
+  {
+   "word": "كان",
+   "level": "advanced",
+   "en": "he was, it was",
+   "ta": "இருந்தார், இருந்தது"
+  },
+  {
+   "word": "امنوا",
+   "level": "advanced",
+   "en": "they believed",
+   "ta": "நம்பிக்கை கொண்டார்கள்"
+  },
+  {
+   "word": "كفروا",
+   "level": "advanced",
+   "en": "they disbelieved",
+   "ta": "நிராகரித்தார்கள்"
+  },
+  {
+   "word": "خلق",
+   "level": "advanced",
+   "en": "He created",
+   "ta": "படைத்தான்"
+  },
+  {
+   "word": "انزل",
+   "level": "advanced",
+   "en": "He sent down",
+   "ta": "இறக்கினான்"
+  },
+  {
+   "word": "يعلم",
+   "level": "advanced",
+   "en": "He knows",
+   "ta": "அறிகிறான்"
+  },
+  {
+   "word": "تعملون",
+   "level": "advanced",
+   "en": "you do",
+   "ta": "நீங்கள் செய்கிறீர்கள்"
+  },
+  {
+   "word": "الصالحات",
+   "level": "advanced",
+   "en": "righteous deeds",
+   "ta": "நற்செயல்கள்"
+  },
+  {
+   "word": "عليم",
+   "level": "advanced",
+   "en": "All-Knowing",
+   "ta": "நன்கறிந்தவன்"
+  },
+  {
+   "word": "حكيم",
+   "level": "advanced",
+   "en": "All-Wise",
+   "ta": "ஞானமிக்கவன்"
+  },
+  {
+   "word": "غفور",
+   "level": "advanced",
+   "en": "Most Forgiving",
+   "ta": "மிக மன்னிப்பவன்"
+  },
+  {
+   "word": "رحيم",
+   "level": "advanced",
+   "en": "Most Merciful",
+   "ta": "மிகக் கருணையாளன்"
+  },
+  {
+   "word": "الرحمن",
+   "level": "advanced",
+   "en": "the Most Gracious",
+   "ta": "அளவற்ற அருளாளன்"
+  },
+  {
+   "word": "عظيم",
+   "level": "advanced",
+   "en": "great, tremendous",
+   "ta": "மகத்தான"
+  },
+  {
+   "word": "مبين",
+   "level": "advanced",
+   "en": "clear",
+   "ta": "தெளிவான"
+  }
+ ]
+}

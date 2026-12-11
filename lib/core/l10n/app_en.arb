@@ -1,0 +1,1126 @@
+{
+  "@@locale": "en",
+  "appName": "Hidayah",
+  "welcomeGreeting": "Assalamu Alaikum",
+  "welcomeBody": "Before you begin, let us start where the revelation began.",
+  "welcomeBegin": "Begin",
+  "alAlaqIntro": "The first verses revealed to the Prophet ﷺ",
+  "verseNumber": "Verse {number}",
+  "@verseNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "playVerse": "Listen to verse {number}",
+  "@playVerse": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "listen": "Listen to the recitation",
+  "pause": "Pause",
+  "recitationBy": "Recited by {name}",
+  "@recitationBy": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "continueLabel": "Continue",
+  "back": "Back",
+  "skip": "Skip",
+  "duaHeading": "A dua for knowledge",
+  "duaTransliterationLabel": "Transliteration",
+  "duaFromVerse": "From Surah Ṭā-Hā · {reference}",
+  "@duaFromVerse": {
+    "placeholders": {
+      "reference": {
+        "type": "String"
+      }
+    }
+  },
+  "showFullVerse": "Show the full verse",
+  "hideFullVerse": "Hide the full verse",
+  "beginJourney": "Begin Your Quran Journey",
+  "translationNotice": "Translations convey the meaning; they are not the Quran itself.",
+  "audioError": "The recitation could not be played.",
+  "loadError": "The content could not be loaded.",
+  "retry": "Try again",
+  "homeGreeting": "Assalamu Alaikum",
+  "homeSubtitle": "Welcome to Hidayah",
+  "quickAccess": "Quick access",
+  "moduleQuran": "Quran",
+  "modulePrayerTimes": "Prayer Times",
+  "moduleQibla": "Qibla",
+  "moduleDuaDiary": "Dua Diary",
+  "moduleTajweed": "Tajweed",
+  "moduleArabicCoach": "Arabic Coach",
+  "moduleHadith": "Hadith",
+  "moduleBayan": "Bayan",
+  "moduleNotes": "Notes",
+  "comingSoon": "Coming soon",
+  "moduleComingSoon": "{module} is coming soon, in shā’ Allāh.",
+  "@moduleComingSoon": {
+    "placeholders": {
+      "module": {
+        "type": "String"
+      }
+    }
+  },
+  "revisitIntroTitle": "The first revelation",
+  "revisitIntroBody": "Revisit Surah Al-ʿAlaq 1–5 and the dua for knowledge.",
+  "settingsTitle": "Settings",
+  "appearanceTitle": "Appearance",
+  "themeSystem": "System",
+  "themeLight": "Light",
+  "themeDark": "Dark",
+  "themeSepia": "Sepia",
+  "languageTitle": "App language",
+  "languageSystem": "Device language",
+  "introductionTitle": "Introduction",
+  "aboutTitle": "About",
+  "aboutMission": "A peaceful companion for reading, learning and memorising the Quran.",
+  "sourcesTitle": "Sources & attribution",
+  "sourceQuranText": "Quran Arabic text",
+  "sourceTranslations": "Translations",
+  "sourceRecitation": "Recitation",
+  "sourceFonts": "Fonts",
+  "version": "Version {version}",
+  "@version": {
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "addBookmark": "Add bookmark",
+  "editBookmark": "Edit bookmark",
+  "addToAnotherCollection": "Add to another collection",
+  "bookmarked": "Bookmarked",
+  "bookmarksTitle": "Bookmarks",
+  "bookmarksCount": "{count, plural, =0{No bookmarks} =1{1 bookmark} other{{count} bookmarks}}",
+  "@bookmarksCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "bookmarkRange": "Verses",
+  "throughVerse": "Through verse",
+  "fewerVerses": "Fewer verses",
+  "moreVerses": "More verses",
+  "collectionLabel": "Collection",
+  "collectionsTab": "Collections",
+  "historyTab": "History",
+  "newCollection": "New collection",
+  "renameCollection": "Rename",
+  "collectionName": "Collection name",
+  "collectionDailyReading": "Daily Reading",
+  "collectionMemorization": "Memorization",
+  "collectionImportantVerses": "Important Verses",
+  "collectionFamilyReading": "Family Reading",
+  "collectionStudyNotes": "Study Notes",
+  "collectionEmpty": "No bookmarks here yet. Tap any verse in the reader to bookmark it.",
+  "collectionMissing": "This collection no longer exists.",
+  "deleteCollectionTitle": "Delete “{name}”?",
+  "@deleteCollectionTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "deleteCollectionBody": "{count, plural, =0{This collection is empty.} =1{Its 1 bookmark will also be deleted.} other{Its {count} bookmarks will also be deleted.}}",
+  "@deleteCollectionBody": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "colorLabel": "Colour",
+  "useCollectionColor": "Use collection colour",
+  "personalNote": "Personal note",
+  "save": "Save",
+  "cancel": "Cancel",
+  "delete": "Delete",
+  "remove": "Remove",
+  "clear": "Clear",
+  "clearAll": "Clear all",
+  "more": "More",
+  "clearHistoryTitle": "Clear reading history",
+  "historyEmpty": "Your reading history will appear here.",
+  "continueReading": "Continue reading",
+  "resume": "Resume",
+  "verseOf": "Verse {ayah} of {total}",
+  "@verseOf": {
+    "placeholders": {
+      "ayah": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "verseShort": "v. {ayah}",
+  "@verseShort": {
+    "placeholders": {
+      "ayah": {
+        "type": "int"
+      }
+    }
+  },
+  "quranProgress": "{percent}% of the Quran",
+  "@quranProgress": {
+    "placeholders": {
+      "percent": {
+        "type": "String"
+      }
+    }
+  },
+  "startReadingTitle": "Begin reading the Quran",
+  "startReadingBody": "Open the surah index to choose where to start.",
+  "copyVerse": "Copy verse",
+  "copied": "Copied",
+  "arabicTextSource": "Arabic text: {source}",
+  "@arabicTextSource": {
+    "placeholders": {
+      "source": {
+        "type": "String"
+      }
+    }
+  },
+  "footnotes": "Footnotes",
+  "goTo": "Go to",
+  "goToVerse": "Go to verse",
+  "goToPage": "Go to page (1–{total})",
+  "@goToPage": {
+    "placeholders": {
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "verseRange": "Verse number (1–{total})",
+  "@verseRange": {
+    "placeholders": {
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "juzNumber": "Juz {number}",
+  "@juzNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "hizbQuarter": "Hizb {hizb} · {quarter}/4",
+  "@hizbQuarter": {
+    "placeholders": {
+      "hizb": {
+        "type": "int"
+      },
+      "quarter": {
+        "type": "int"
+      }
+    }
+  },
+  "pageNumber": "Page {number}",
+  "@pageNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "rukuNumber": "Ruku {number}",
+  "@rukuNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "rukusTitle": "Rukus",
+  "manzilNumber": "Manzil {number}",
+  "@manzilNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "sajdah": "Sajdah",
+  "meccan": "Meccan",
+  "medinan": "Medinan",
+  "versesCount": "{count, plural, =1{1 verse} other{{count} verses}}",
+  "@versesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "rukusCount": "{count, plural, =1{1 ruku} other{{count} rukus}}",
+  "@rukusCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "previousSurah": "Previous surah",
+  "nextSurah": "Next surah",
+  "surahIndex": "Surah index",
+  "tabSurah": "Surah",
+  "tabJuz": "Juz",
+  "tabPage": "Page",
+  "tabManzil": "Manzil",
+  "search": "Search",
+  "searchHint": "Surah, 2:255, Arabic, English or Tamil",
+  "searchTips": "Search surah names, references like 2:255, juz or page numbers, or words in Arabic (with or without harakat), English or Tamil.",
+  "recentSearches": "Recent searches",
+  "noResults": "No results for “{query}”.",
+  "@noResults": {
+    "placeholders": {
+      "query": {
+        "type": "String"
+      }
+    }
+  },
+  "matchingVerses": "{count, plural, =1{1 matching verse} other{{count} matching verses}}",
+  "@matchingVerses": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "readingSettingsTitle": "Reading settings",
+  "readingSettingsSubtitle": "Arabic style, translations, text size and spacing",
+  "arabicStyleTitle": "Arabic script & font",
+  "styleUthmaniAmiri": "Uthmani · Amiri Quran",
+  "styleUthmaniScheherazade": "Uthmani · Scheherazade",
+  "styleNaskh": "Naskh · Simple script",
+  "styleUthmaniDescription": "Madani mushaf (Uthmani) orthography",
+  "styleNaskhDescription": "Simplified (imlāʾī) spelling in a Naskh font",
+  "translationTitle": "Translation",
+  "modeArabicOnly": "Arabic",
+  "modeAll": "All",
+  "textSizeTitle": "Text & spacing",
+  "arabicSize": "Arabic size",
+  "translationSize": "Translation size",
+  "lineSpacing": "Line spacing",
+  "verseSpacing": "Verse spacing",
+  "resetReadingSettings": "Reset to defaults",
+  "sourceMetadata": "Juz, hizb, manzil, ruku, page and sajdah positions: Tanzil quran-data (CC BY)",
+  "contentVersion": "Quran data version {version}",
+  "@contentVersion": {
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "topMatchingVerses": "Top {count} matching verses",
+  "@topMatchingVerses": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "close": "Close",
+  "play": "Play",
+  "previousVerse": "Previous verse",
+  "nextVerse": "Next verse",
+  "recitationSettings": "Recitation settings",
+  "recitationUnavailable": "Recitation unavailable – check your connection",
+  "reciterTitle": "Reciter",
+  "playbackSpeed": "Playback speed",
+  "repeatOff": "Repeat off",
+  "repeatVerse": "Repeat verse",
+  "repeatSurah": "Repeat surah",
+  "followRecitation": "Follow the recitation",
+  "followRecitationBody": "Scroll to keep the recited verse on screen",
+  "offlineAudio": "Offline audio",
+  "download": "Download",
+  "downloadSurahAudio": "Download this surah",
+  "surahAvailableOffline": "Available offline",
+  "downloadFailed": "Download stopped – try again when online",
+  "downloadingVerses": "Downloading {done} of {total}",
+  "@downloadingVerses": {
+    "placeholders": {
+      "done": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "versesDownloaded": "{done} of {total} verses on this device",
+  "@versesDownloaded": {
+    "placeholders": {
+      "done": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "recitationSourceNote": "Verse-by-verse recitations are streamed from EveryAyah.com. Downloaded surahs play without an internet connection.",
+  "fingerReadingMode": "Finger Reading Mode",
+  "fingerReadingIntro": "Slide one finger along the lines as you read. The verse and word under your finger are highlighted. Use two fingers to scroll, or rest your finger near the top or bottom edge to move gently.",
+  "fingerHint": "One finger to read · two fingers to scroll",
+  "fingerWhenTouching": "When my finger reaches a verse",
+  "fingerHighlightOnly": "Highlight only",
+  "fingerHighlightRecite": "Highlight and recite",
+  "fingerHighlightTranslation": "Highlight and show translation",
+  "fingerReciteAdvance": "Recite and continue automatically",
+  "exitFingerReading": "Exit Finger Reading",
+  "highlightColor": "Highlight colour",
+  "highlightWord": "Also highlight the word under my finger",
+  "hapticFeedback": "Haptic feedback",
+  "hapticFeedbackBody": "A gentle tick when you reach a new verse",
+  "layoutTitle": "Layout",
+  "layoutVerses": "Verses",
+  "layoutMushaf": "Mushaf",
+  "layoutMinimal": "Minimal",
+  "layoutMushafNote": "Continuous Arabic grouped by Madani mushaf page. Lines follow your screen, so it is not a page-exact copy of the printed mushaf.",
+  "tajweedLegend": "Tajweed colours",
+  "tajweedColours": "Tajweed colour-coding",
+  "tajweedColoursBody": "Colour letters by tajweed rule",
+  "tajweedUthmaniOnly": "Available with the Uthmani styles",
+  "tajweedDisclaimer": "Tajweed colours come from computed annotations of the Hafs recitation. They are a reading aid and may contain mistakes; learn tajweed with a qualified teacher.",
+  "downloadedRecitations": "Downloaded recitations",
+  "storageUsed": "{size} MB on this device",
+  "@storageUsed": {
+    "placeholders": {
+      "size": {
+        "type": "String"
+      }
+    }
+  },
+  "deleteDownloadsTitle": "Delete all downloaded recitations?",
+  "prayerFajr": "Fajr",
+  "prayerSunrise": "Sunrise",
+  "prayerDhuhr": "Dhuhr",
+  "prayerAsr": "Asr",
+  "prayerMaghrib": "Maghrib",
+  "prayerIsha": "Isha",
+  "methodMwl": "Muslim World League",
+  "methodKarachi": "University of Islamic Sciences, Karachi",
+  "methodUmmAlQura": "Umm al-Qura University, Makkah",
+  "methodEgyptian": "Egyptian General Authority of Survey",
+  "methodIsna": "Islamic Society of North America (ISNA)",
+  "methodDubai": "Dubai",
+  "methodQatar": "Qatar",
+  "methodKuwait": "Kuwait",
+  "methodMoonsighting": "Moonsighting Committee Worldwide",
+  "methodSingapore": "Singapore (MUIS)",
+  "methodTurkey": "Diyanet (Turkey)",
+  "methodTehran": "Institute of Geophysics, Tehran",
+  "prayerSettings": "Prayer time settings",
+  "prayerLocation": "Location",
+  "prayerSetupTitle": "Set up prayer times",
+  "prayerSetupBody": "Prayer times are calculated from your location and a calculation method you choose. Nothing is assumed – times appear once both are set.",
+  "prayerSetupShort": "Choose your location to see today's prayer times.",
+  "useCurrentLocation": "Use my current location",
+  "chooseCity": "Choose a city",
+  "searchCity": "Search for a city",
+  "citySourceNote": "City list: GeoNames (CC BY 4.0). Works offline.",
+  "change": "Change",
+  "chooseCalculationMethod": "Choose a calculation method",
+  "chooseMethodHint": "Choose the method used by your local mosque or authority.",
+  "noLocationYet": "No location set",
+  "calculationMethod": "Calculation method",
+  "commonHere": "Common here",
+  "calculatedWith": "Calculated with {method}",
+  "@calculatedWith": {
+    "placeholders": {
+      "method": {
+        "type": "String"
+      }
+    }
+  },
+  "timesInZone": "times in {zone}",
+  "@timesInZone": {
+    "placeholders": {
+      "zone": {
+        "type": "String"
+      }
+    }
+  },
+  "asrTitle": "Asr calculation",
+  "asrStandard": "Standard (Shāfiʿī, Mālikī, Ḥanbalī)",
+  "asrHanafi": "Ḥanafī",
+  "highLatitudeTitle": "High-latitude rule",
+  "highLatitudeBody": "Used where twilight lasts all night (far north or south) to keep Fajr and Isha reasonable.",
+  "highLatMiddle": "Middle of the night",
+  "highLatSeventh": "One-seventh of the night",
+  "highLatAngle": "Twilight angle",
+  "adjustmentsTitle": "Fine-tune times",
+  "adjustmentsBody": "Add or subtract minutes to match your local mosque timetable.",
+  "minutesShort": "min",
+  "daysShort": "d",
+  "decrease": "Decrease",
+  "increase": "Increase",
+  "hijriDateTitle": "Hijri date",
+  "hijriAdjustment": "Adjust Hijri date",
+  "hijriNote": "Based on the Umm al-Qura calendar. Adjust by a day if your community follows local moon sighting.",
+  "prayerNotifications": "Prayer notifications",
+  "notificationSound": "Sound",
+  "notificationSoundBody": "Play the notification sound (off = silent)",
+  "remindBefore": "Notify",
+  "atPrayerTime": "At prayer time",
+  "minutesBefore": "{minutes} min before",
+  "@minutesBefore": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "alertOnFor": "{prayer} notification on",
+  "@alertOnFor": {
+    "placeholders": {
+      "prayer": {
+        "type": "String"
+      }
+    }
+  },
+  "alertOffFor": "{prayer} notification off",
+  "@alertOffFor": {
+    "placeholders": {
+      "prayer": {
+        "type": "String"
+      }
+    }
+  },
+  "prayerAlertsOff": "Off",
+  "notificationPermissionDenied": "Notifications are turned off for Hidayah in system settings.",
+  "prayerAccuracyNote": "Calculated times can differ by a few minutes from local mosque timetables; use “Fine-tune times” to match yours.",
+  "nextPrayer": "Next prayer",
+  "remaining": "Remaining",
+  "inDuration": "in {time}",
+  "@inDuration": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "monthlyTimetable": "Monthly timetable",
+  "previousMonth": "Previous month",
+  "nextMonth": "Next month",
+  "dateColumn": "Date",
+  "locationServicesOff": "Location services are off.",
+  "locationDenied": "Location permission was not granted. You can choose a city instead.",
+  "locationDeniedForever": "Location access is blocked for Hidayah. Allow it in Settings, or choose a city.",
+  "locationUnavailable": "Your location could not be determined. Try again outdoors, or choose a city.",
+  "openSettings": "Settings",
+  "qiblaFinder": "Qibla Finder",
+  "qiblaNeedsLocation": "The Qibla direction is calculated from your location. Allow location or choose a city.",
+  "qiblaBearing": "Qibla {degrees}° from true north",
+  "@qiblaBearing": {
+    "placeholders": {
+      "degrees": {
+        "type": "String"
+      }
+    }
+  },
+  "distanceToMakkah": "{km} km to Makkah",
+  "@distanceToMakkah": {
+    "placeholders": {
+      "km": {
+        "type": "int"
+      }
+    }
+  },
+  "facingQibla": "You are facing the Qibla",
+  "turnRight": "Turn right {degrees}°",
+  "@turnRight": {
+    "placeholders": {
+      "degrees": {
+        "type": "int"
+      }
+    }
+  },
+  "turnLeft": "Turn left {degrees}°",
+  "@turnLeft": {
+    "placeholders": {
+      "degrees": {
+        "type": "int"
+      }
+    }
+  },
+  "compassStarting": "Starting the compass…",
+  "compassNoTrueNorth": "The compass cannot find true north yet. Allow location access and calibrate.",
+  "noCompassSensor": "This device has no compass sensor. The Qibla is {degrees}° clockwise from true north – use a physical compass or a known landmark.",
+  "@noCompassSensor": {
+    "placeholders": {
+      "degrees": {
+        "type": "String"
+      }
+    }
+  },
+  "compassLowAccuracy": "Compass accuracy is low.",
+  "calibrate": "Calibrate",
+  "calibrateCompass": "Calibrate the compass",
+  "calibrationSteps": "Hold the phone and move it in a figure-of-eight a few times, tilting it as you go. Stay away from metal, magnets, speakers and magnetic phone cases.",
+  "qiblaTips": "Hold the phone flat. The direction is a great-circle calculation to the Kaaba (21.4225° N, 39.8262° E) and works offline.",
+  "north": "N",
+  "east": "E",
+  "south": "S",
+  "west": "W",
+  "remindersTitle": "Reminders",
+  "newReminder": "New reminder",
+  "editReminder": "Edit reminder",
+  "remindersEmpty": "Add reminders for Quran reading, duas or memorisation.",
+  "reminderQuran": "Quran reading",
+  "reminderDua": "Daily dua",
+  "reminderMemorization": "Memorisation",
+  "reminderVerse": "Verse",
+  "reminderCustom": "Custom",
+  "reminderTitleLabel": "Title",
+  "reminderMessageLabel": "Message (optional)",
+  "timeLabel": "Time",
+  "dateLabel": "Date",
+  "repeatLabel": "Repeat",
+  "everyDay": "Every day",
+  "someDays": "Some days",
+  "once": "Once",
+  "remindMeToRead": "Remind me to read this",
+  "readVerseReminder": "Read {reference}",
+  "@readVerseReminder": {
+    "placeholders": {
+      "reference": {
+        "type": "String"
+      }
+    }
+  },
+  "snoozeMinutes": "Snooze {minutes} min",
+  "@snoozeMinutes": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "notificationPrayerTitle": "Time for {prayer}",
+  "@notificationPrayerTitle": {
+    "placeholders": {
+      "prayer": {
+        "type": "String"
+      }
+    }
+  },
+  "notificationPrayerBody": "{prayer} has begun in {place}",
+  "@notificationPrayerBody": {
+    "placeholders": {
+      "prayer": {
+        "type": "String"
+      },
+      "place": {
+        "type": "String"
+      }
+    }
+  },
+  "notificationPrayerSoon": "{prayer} begins in {minutes} minutes",
+  "@notificationPrayerSoon": {
+    "placeholders": {
+      "prayer": {
+        "type": "String"
+      },
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "newDua": "New dua",
+  "editDua": "Edit dua",
+  "duaDiaryIntro": "Your private space for personal duas. Everything stays on this device.",
+  "duaCounts": "{total} duas · {answered} answered",
+  "@duaCounts": {
+    "placeholders": {
+      "total": {
+        "type": "int"
+      },
+      "answered": {
+        "type": "int"
+      }
+    }
+  },
+  "searchDuas": "Search your duas",
+  "duaEmpty": "Write your first dua.",
+  "noMatches": "Nothing matches.",
+  "duaTitleLabel": "Title",
+  "duaTextLabel": "Your dua",
+  "duaTextHint": "Write it in any language",
+  "categoryLabel": "Category",
+  "duaCatFamily": "Family",
+  "duaCatHealth": "Health",
+  "duaCatKnowledge": "Knowledge",
+  "duaCatWork": "Work",
+  "duaCatProtection": "Protection",
+  "duaCatGratitude": "Gratitude",
+  "duaCatPersonal": "Personal",
+  "markImportant": "Important",
+  "markAnswered": "Answered",
+  "answered": "Answered",
+  "unanswered": "Unanswered",
+  "privateNotesLabel": "Private notes",
+  "storedOnDevice": "Stored only on this device.",
+  "deleteDuaTitle": "Delete this dua?",
+  "deleteEntryTitle": "Delete this entry?",
+  "cannotUndo": "This cannot be undone.",
+  "itemMissing": "This item no longer exists.",
+  "filterAll": "All",
+  "filterActive": "Active",
+  "filterAnswered": "Answered",
+  "filterImportant": "Important",
+  "filterQuestions": "Questions",
+  "filterUnanswered": "Unanswered",
+  "filterNotes": "Notes",
+  "notesTitle": "Questions & Notes",
+  "notesDisclaimer": "Record questions and what you learn. Hidayah never generates religious answers: write answers you received from qualified scholars and note the reference.",
+  "searchNotes": "Search questions and notes",
+  "notesEmpty": "Add a question to ask a scholar, or a note from a lesson.",
+  "newEntry": "New",
+  "editEntry": "Edit",
+  "kindQuestion": "Question",
+  "kindNote": "Note",
+  "questionLabel": "Your question",
+  "questionDetailsLabel": "Details (optional)",
+  "titleLabel": "Title",
+  "noteBodyLabel": "Note",
+  "referencesLabel": "References",
+  "referencesHint": "e.g. Surah, verse, hadith number, book, scholar",
+  "answerLabel": "Answer received",
+  "answerHint": "Who answered, and their evidence",
+  "noteCatSalah": "Salah",
+  "noteCatQuran": "Quran understanding",
+  "noteCatHadith": "Hadith clarification",
+  "noteCatHistory": "Islamic history",
+  "noteCatDaily": "Daily learning",
+  "noteCatOther": "Other",
+  "privacyLockTitle": "Lock Dua Diary & Notes",
+  "privacyLockBody": "Require Face ID, fingerprint or device passcode",
+  "privacyLockUnavailable": "Set up a screen lock on this device to use this.",
+  "privateSpaceLocked": "Your Dua Diary and Notes are locked.",
+  "unlock": "Unlock",
+  "unlockReason": "Unlock your private Dua Diary and Notes",
+  "sourcePrayerData": "Prayer times, calendar & places",
+  "addNote": "Add note",
+  "editNote": "Edit note",
+  "removeBookmark": "Remove bookmark",
+  "moreActions": "More",
+  "share": "Share",
+  "copyText": "Copy text",
+  "openInReader": "Open in the Quran reader",
+  "listenFromStart": "Listen from the start",
+  "languageEnglish": "English",
+  "languageTamil": "Tamil",
+  "arabicTextSize": "Arabic text size",
+  "translatorNotNamed": "translator not named in the source",
+  "matchCount": "{count, plural, =1{1 match} other{{count} matches}}",
+  "@matchCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "topMatches": "Top {count} matches",
+  "@topMatches": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "dailyHadith": "Daily Hadith",
+  "hadithPreparing": "Preparing the Hadith collections. This happens once.",
+  "hadithSearchHint": "Search hadith or a number (e.g. Bukhari 1)",
+  "hadithSearchTips": "Search words in Arabic, English or Tamil, or a reference such as \"Bukhari 1\" or \"Muslim 8a\".",
+  "hadithCollectionStats": "{hadiths} hadith · {books} books",
+  "@hadithCollectionStats": {
+    "placeholders": {
+      "hadiths": {
+        "type": "int"
+      },
+      "books": {
+        "type": "int"
+      }
+    }
+  },
+  "hadithTranslatorLine": "English translation: {name}",
+  "@hadithTranslatorLine": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "hadithCount": "{count, plural, =1{1 hadith} other{{count} hadith}}",
+  "@hadithCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "hadithSaved": "Saved hadith",
+  "hadithSavedCount": "{count, plural, =0{Bookmarks and notes appear here} =1{1 saved} other{{count} saved}}",
+  "@hadithSavedCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "hadithSavedEmpty": "Bookmark a hadith or add a note to it and it will appear here.",
+  "hadithSourceSummary": "Texts from {source}. Open the menu on any hadith for its full reference and translators.",
+  "@hadithSourceSummary": {
+    "placeholders": {
+      "source": {
+        "type": "String"
+      }
+    }
+  },
+  "hadithIntroduction": "Introduction",
+  "hadithEditionNumber": "edition no. {number}",
+  "@hadithEditionNumber": {
+    "placeholders": {
+      "number": {
+        "type": "String"
+      }
+    }
+  },
+  "hadithInBook": "Book {book}, Hadith {hadith}",
+  "@hadithInBook": {
+    "placeholders": {
+      "book": {
+        "type": "int"
+      },
+      "hadith": {
+        "type": "int"
+      }
+    }
+  },
+  "hadithNoBookReference": "The source gives no in-book reference",
+  "hadithArabicMissing": "The source edition has no Arabic text for this entry.",
+  "hadithTranslationMissing": "Not available for this hadith in the source edition.",
+  "hadithTranslationLabel": "{language} translation · {translator}",
+  "@hadithTranslationLabel": {
+    "placeholders": {
+      "language": {
+        "type": "String"
+      },
+      "translator": {
+        "type": "String"
+      }
+    }
+  },
+  "hadithDisplayOptions": "Display",
+  "hadithReferenceInfo": "Reference information",
+  "hadithNoteTitle": "Your note",
+  "hadithNoteHint": "Private to this device",
+  "hadithCollection": "Collection",
+  "hadithReference": "Reference",
+  "hadithNumbering": "Numbering",
+  "hadithNumberingAbdulBaqi": "Muhammad Fuad Abd al-Baqi (narrations under one number are lettered a, b, c…)",
+  "hadithBook": "Book",
+  "hadithInBookLabel": "In-book reference",
+  "hadithEditionNumberLabel": "Edition number",
+  "hadithTranslators": "Translations",
+  "hadithSource": "Source",
+  "hadithSourceCommit": "Version {commit}",
+  "@hadithSourceCommit": {
+    "placeholders": {
+      "commit": {
+        "type": "String"
+      }
+    }
+  },
+  "hadithSourceNote": "Texts are shown exactly as in the source edition. Gaps in the source (missing Tamil, missing references) are shown as gaps, never filled in.",
+  "hadithShareTranslation": "Translation – {names}",
+  "@hadithShareTranslation": {
+    "placeholders": {
+      "names": {
+        "type": "String"
+      }
+    }
+  },
+  "hadithShareSource": "Source: {source} · Shared from Hidayah",
+  "@hadithShareSource": {
+    "placeholders": {
+      "source": {
+        "type": "String"
+      }
+    }
+  },
+  "contentPendingReview": "These lessons were prepared for Hidayah and are awaiting review by a qualified teacher. Quranic text and examples come from the app's verified Quran data.",
+  "levelBeginner": "Beginner",
+  "levelIntermediate": "Intermediate",
+  "levelAdvanced": "Advanced",
+  "learningProgressTitle": "Learning progress",
+  "learnedToday": "{count, plural, =0{Nothing studied yet today} =1{1 item today} other{{count} items today}}",
+  "@learnedToday": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "learningStreak": "{days, plural, =0{No streak yet} =1{1-day streak} other{{days}-day streak}}",
+  "@learningStreak": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    }
+  },
+  "learnedTotal": "{count} learned",
+  "@learnedTotal": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "progressOf": "{done} of {total}",
+  "@progressOf": {
+    "placeholders": {
+      "done": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "lessonsProgress": "{done} of {total} lessons studied",
+  "@lessonsProgress": {
+    "placeholders": {
+      "done": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "markStudied": "Mark as studied",
+  "markedStudied": "Studied",
+  "markLearned": "Mark as learned",
+  "markedLearned": "Learned",
+  "markRead": "I have read this",
+  "markedRead": "Read",
+  "notTriedYet": "Not tried yet",
+  "bestScore": "Best {percent}%",
+  "@bestScore": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "quizScore": "{correct} / {total} correct",
+  "@quizScore": {
+    "placeholders": {
+      "correct": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "questionOf": "Question {n} of {total}",
+  "@questionOf": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "answerCorrect": "Correct.",
+  "answerWrong": "Not quite – the answer is {answer}.",
+  "@answerWrong": {
+    "placeholders": {
+      "answer": {
+        "type": "String"
+      }
+    }
+  },
+  "nextQuestion": "Next",
+  "seeScore": "See score",
+  "tryAgain": "Try again",
+  "quizUnavailable": "No questions are available for this practice.",
+  "exampleVerse": "Example",
+  "quranExamples": "Examples from the Quran",
+  "quranExamplesNote": "Coloured letters show where the rule applies, from the cpfair/quran-tajweed annotations of the Tanzil text. Tap play to hear the verse recited.",
+  "practiceThisRule": "Practise this rule",
+  "practiceAllRules": "Practise all rules",
+  "tajweedPractice": "Tajweed practice",
+  "whichRuleApplies": "Which rule applies to the highlighted letters?",
+  "coachAlphabet": "Arabic alphabet",
+  "coachHarakat": "Harakat (vowel marks)",
+  "coachJoining": "Letter joining",
+  "coachReading": "Reading practice",
+  "coachVocabulary": "Quranic vocabulary",
+  "quizLetters": "Letter quiz",
+  "quizHarakat": "Harakat quiz",
+  "quizVocabulary": "Vocabulary quiz",
+  "quizWhichLetter": "Which letter is this?",
+  "quizHowRead": "How is this read?",
+  "quizWordMeaning": "What does this word mean?",
+  "coachAudioNote": "Pronunciation is real recitation: Quran.com's word-by-word recordings for every word, letter example and vowel example, and the verse recitation for whole verses. A word downloads the first time you hear it and then plays offline. Letters are taught through Quran words rather than separate letter recordings.",
+  "letterSound": "Sound: {sound}",
+  "@letterSound": {
+    "placeholders": {
+      "sound": {
+        "type": "String"
+      }
+    }
+  },
+  "letterMakhraj": "Pronounced from: {place}",
+  "@letterMakhraj": {
+    "placeholders": {
+      "place": {
+        "type": "String"
+      }
+    }
+  },
+  "makhrajJawf": "the open space of the mouth (al-jawf)",
+  "makhrajThroat": "the throat (al-halq)",
+  "makhrajTongue": "the tongue (al-lisan)",
+  "makhrajLips": "the lips (ash-shafatan)",
+  "letterForms": "Forms",
+  "formIsolated": "Alone",
+  "formInitial": "Start",
+  "formMedial": "Middle",
+  "formFinal": "End",
+  "letterNonConnector": "This letter never joins to the letter after it, so the next letter takes its starting form.",
+  "withHarakat": "With harakat",
+  "hearLetterName": "Hear its name recited ({verse})",
+  "@hearLetterName": {
+    "placeholders": {
+      "verse": {
+        "type": "String"
+      }
+    }
+  },
+  "joiningIntro": "Most letters join to the letters on both sides and change shape: a start, middle and end form, as well as the form written alone.",
+  "joiningNonConnectors": "Six letters join only to the letter before them:",
+  "joiningExercise": "Join the letters – words from the Quran",
+  "showJoined": "Show the word",
+  "wordOccurrences": "{count, plural, =1{Once in the Quran as a separate word} other{{count} times in the Quran as a separate word}}",
+  "@wordOccurrences": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "readingIntro": "Read each verse yourself first, then listen to the recitation to check your reading.",
+  "readingSteps": "Read slowly, then tap play on each verse to compare with the reciter.",
+  "showMeaning": "Show meaning",
+  "vocabularyIntro": "Common words of the Quran. The count and the example verse are read from the Quran text; tap a word to see it in its verse.",
+  "bayanTopics": "Topics",
+  "bayanSaved": "Saved for later & bookmarks",
+  "bayanLectures": "Lectures",
+  "bayanSearchHint": "Search topics and lectures",
+  "bayanAddLecture": "Add lecture",
+  "bayanProviderNote": "Hidayah does not bundle or generate lectures. Add talks from scholars you trust; lectures from verified educational providers can be connected in a later update.",
+  "bayanSaveTopic": "Save topic",
+  "bayanUnsaveTopic": "Remove saved topic",
+  "bayanNoLectures": "No lectures saved for this topic yet.",
+  "bayanReadingMaterials": "Reading from the Quran",
+  "bayanRelatedHadith": "Related hadith",
+  "bayanAudio": "Audio",
+  "bayanVideo": "Video",
+  "bayanReading": "Reading",
+  "bayanOpen": "Open",
+  "bayanCannotOpen": "This link could not be opened.",
+  "bayanPlaybackError": "Could not play",
+  "bayanSpeaker": "Speaker (optional)",
+  "bayanLink": "Link (optional)",
+  "bayanLinkInvalid": "Enter a web link starting with https://",
+  "bayanTopic": "Topic",
+  "bayanNotes": "Notes (optional)",
+  "bayanSaveForLater": "Save for later",
+  "bayanVerifyNote": "Add lectures from qualified, trusted scholars. Your library stays on this device.",
+  "sourceHadith": "Hadith",
+  "sourceLearning": "Learning content",
+  "bayanPlay": "Play lecture",
+  "dailyInspiration": "Daily inspiration",
+  "dailyVerse": "Verse",
+  "dailyDua": "Dua",
+  "todayProgress": "Today",
+  "statVersesToday": "verses read",
+  "statMinutesToday": "minutes reading",
+  "statReadingStreak": "day streak",
+  "pronounce": "Hear pronunciation",
+  "pronunciationOffline": "Connect to the internet the first time you hear a word; after that it plays offline.",
+  "wordFromVerse": "Recited word from {verse}",
+  "@wordFromVerse": {
+    "placeholders": {
+      "verse": {
+        "type": "String"
+      }
+    }
+  },
+  "hearWord": "Hear {word}",
+  "@hearWord": {
+    "placeholders": {
+      "word": {
+        "type": "String"
+      }
+    }
+  },
+  "hearInWord": "Hear it in a Quran word",
+  "wordByWord": "Word by word",
+  "wordByWordHint": "Tap a word to hear it on its own",
+  "sourceWordAudio": "Word-by-word recitation",
+  "guideOff": "Off",
+  "guideTamil": "Tamil script",
+  "guideTanglish": "Tanglish (English letters)",
+  "guideBoth": "Tamil and Tanglish",
+  "pronunciationGuideTitle": "Pronunciation guide",
+  "pronunciationGuideExample": "e.g. {example}",
+  "@pronunciationGuideExample": {
+    "placeholders": {
+      "example": {
+        "type": "String"
+      }
+    }
+  },
+  "pronunciationGuideBody": "Shown under Arabic letters, words and verses to help you read them aloud. It follows Quran.com's word transliteration. Tamil and English letters cannot show every Arabic sound exactly, so always read from the Arabic and listen to the recitation.",
+  "sayLetterName": "Say \"{name}\"",
+  "@sayLetterName": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "noArabicVoice": "This device has no Arabic voice. Add one in your phone's text-to-speech settings.",
+  "deviceVoiceNote": "The letter name is spoken by your phone's voice. For exact pronunciation, listen to the recited word below and check with a teacher."
+}

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Resources referenced only by name from Dart (flutter_local_notifications
+     looks the small icon up at runtime), so the release resource shrinker
+     cannot see that they are used. Without this, notifications fail in
+     release builds. -->
+<resources xmlns:tools="http://schemas.android.com/tools"
+    tools:keep="@drawable/ic_stat_hidayah,@mipmap/ic_launcher" />
